@@ -1,0 +1,225 @@
+{
+  "characters": [
+    {
+      "name": "Tralalero Tralala",
+      "arts": [
+        {"label": "v1_brainrotchars", "url": "https://brainrotcharacters.net/wp-content/uploads/2026/04/Tralalero-Tralala-Official-Italian-Brainrot-Character-Shark-Meme-768x768.webp"},
+        {"label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Tralalero_Tralala.webp"},
+        {"label": "v3_fandom_render", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/0/00/Tralalero_tralala_render.png/revision/latest"},
+        {"label": "v4_wikipedia_collage", "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Italian_brainrot_characters.png"},
+        {"label": "v5_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/a/ab/Tralalero_Tralala.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "Bombardiro Crocodilo",
+      "arts": [
+        {"label": "v1_brainrotchars", "url": "https://brainrotcharacters.net/wp-content/uploads/2026/04/Bombardiro-Crocodilo-Official-Italian-Brainrot-Character-768x768.webp"},
+        {"label": "v2_wikimedia_alt", "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Bombardiro_Crocodillo.jpg"},
+        {"label": "v3_wikimedia_gatino", "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Bombardiro_gatino.webp"},
+        {"label": "v4_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/0/0c/Bombardiro_Crocodilo.png/revision/latest"},
+        {"label": "v5_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/d/d2/Bombardiro_Crocodilo_%28Render%29.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "Tung Tung Tung Sahur",
+      "arts": [
+        {"label": "v1_brainrotchars", "url": "https://brainrotcharacters.net/wp-content/uploads/2026/04/Tung-Tung-Tung-Sahur-Official-Italian-Brainrot-Character-768x768.webp"},
+        {"label": "v2_fandom_render", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/e/e9/Tung_Tung_Sahur_%28Render%29.png/revision/latest"},
+        {"label": "v3_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/5/5b/Tung_Tung_Tung_Sahur.png/revision/latest"},
+        {"label": "v4_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Tung_tung_tung_sahur.webp"},
+        {"label": "v5_fandom3", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/f/f4/Tung_Tung_Sahur.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "Chimpanzini Bananini",
+      "arts": [
+        {"label": "v1_brainrotchars", "url": "https://brainrotcharacters.net/wp-content/uploads/2026/04/Chimpanzini-Bananini-Official-Italian-Brainrot-Character-768x768.webp"},
+        {"label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/ChimpanziniBananini.webp"},
+        {"label": "v3_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/3/3c/Chimpanzini_Bananini.png/revision/latest"},
+        {"label": "v4_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/2/27/Chimpanzini_Bananini_%28Render%29.png/revision/latest"},
+        {"label": "v5_fandom3", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/e/e9/Baby_chimpanzini.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "Brr Brr Patapim",
+      "arts": [
+        {"label": "v1_brainrotchars", "url": "https://brainrotcharacters.net/wp-content/uploads/Brr-Brr-Patapim-Official-Italian-Brainrot-Character-768x768.webp"},
+        {"label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Brr_brr_patapim.jpg"},
+        {"label": "v3_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/d/dc/Brr_Brr_Patapim.png/revision/latest"},
+        {"label": "v4_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/5/56/Brr_Brr_Patapim_%28Render%29.png/revision/latest"},
+        {"label": "v5_fandom3", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/b/b5/Patapim_jr.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "Cappuccino Assassino",
+      "arts": [
+        {"label": "v1_brainrotchars", "url": "https://brainrotcharacters.net/wp-content/uploads/2026/04/Cappuccino-Assassino-Official-Italian-Brainrot-Character-768x768.webp"},
+        {"label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Cappucino_assasino.webp"},
+        {"label": "v3_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/2/22/Cappuccino_Assassino.png/revision/latest"},
+        {"label": "v4_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/5/5f/Cappuccino_Assassino_%28Render%29.png/revision/latest"},
+        {"label": "v5_fandom3", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/0/09/Cappuccino_full.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "Trippi Troppi",
+      "arts": [
+        {"label": "v1_brainrotchars", "url": "https://brainrotcharacters.net/wp-content/uploads/Trippi-Troppi-Official-Italian-Brainrot-Character-768x768.webp"},
+        {"label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Trippi_Troppi_Italian_brainrot.png"},
+        {"label": "v3_wikimedia2", "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Trippi_Troppi2.webp"},
+        {"label": "v4_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/0/00/Trippi_Troppi.png/revision/latest"},
+        {"label": "v5_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/f/f6/Trippi_Troppi_%28Render%29.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "Lirili Larila",
+      "arts": [
+        {"label": "v1_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Liril%C3%AC_Laril%C3%A0.webp"},
+        {"label": "v2_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/c/c3/Lirili_Larila.png/revision/latest"},
+        {"label": "v3_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/8/8b/Lirili_Larila_%28Render%29.png/revision/latest"},
+        {"label": "v4_brainrothub", "url": "https://brainrothub.com/wp-content/uploads/2026/05/lirili-larila-art.webp"},
+        {"label": "v5_fandom3", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/e/e1/LiriliLarila.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "Boneca Ambalabu",
+      "arts": [
+        {"label": "v1_brainrotchars", "url": "https://brainrotcharacters.net/wp-content/uploads/Boneca-Ambalabu-Official-Italian-Brainrot-Character-768x768.webp"},
+        {"label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Boneca_Ambalabu.jpg"},
+        {"label": "v3_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/d/d4/Boneca_Ambalabu.png/revision/latest"},
+        {"label": "v4_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/5/59/Boneca_Ambalabu_%28Render%29.png/revision/latest"},
+        {"label": "v5_fandom3", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/a/ad/Ambalabu_darkest.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "Ballerina Cappuccina",
+      "arts": [
+        {"label": "v1_brainrotchars", "url": "https://brainrotcharacters.net/wp-content/uploads/Ballerina-Cappuccina-Official-Italian-Brainrot-Character-768x768.webp"},
+        {"label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Ballerina_Cappuccina.png"},
+        {"label": "v3_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/4/44/Ballerina_Cappuccina.png/revision/latest"},
+        {"label": "v4_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/e/ef/Ballerina_Cappuccina_%28Render%29.png/revision/latest"},
+        {"label": "v5_fandom3", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/5/5e/Cappuccina_full.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "Bombombini Gusini",
+      "arts": [
+        {"label": "v1_brainrotchars", "url": "https://brainrotcharacters.net/wp-content/uploads/Bombombini-Gusini-Official-Italian-Brainrot-Character-768x768.webp"},
+        {"label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bombini_Gusini.webp"},
+        {"label": "v3_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/5/59/Bombombini_Gusini.png/revision/latest"},
+        {"label": "v4_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/f/f8/Bombombini_Gusini_%28Render%29.png/revision/latest"},
+        {"label": "v5_fandom3", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/7/7a/Gusini_siblings.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "Frigo Camelo",
+      "arts": [
+        {"label": "v1_brainrotchars", "url": "https://brainrotcharacters.net/wp-content/uploads/Frigo-Camelo-Official-Italian-Brainrot-Character-768x768.webp"},
+        {"label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Frigo_Camelo.png"},
+        {"label": "v3_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/2/2a/Frigo_Camelo.png/revision/latest"},
+        {"label": "v4_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/e/eb/Frigo_Camelo_%28Render%29.png/revision/latest"},
+        {"label": "v5_fandom3", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/0/09/FrigoCamelo.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "Bobrito Bandito",
+      "arts": [
+        {"label": "v1_brainrotchars", "url": "https://brainrotcharacters.net/wp-content/uploads/Bobritto-Bandito-Official-Italian-Brainrot-Character-768x768.webp"},
+        {"label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Bobrito_Bandito_screenshot.png"},
+        {"label": "v3_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/5/50/Bobrito_Bandito.png/revision/latest"},
+        {"label": "v4_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/e/e9/Bobrito_Bandito_%28Render%29.png/revision/latest"},
+        {"label": "v5_fandom3", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/3/36/Bobrito_full.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "La Vaca Saturno Saturnita",
+      "arts": [
+        {"label": "v1_brainrotchars", "url": "https://brainrotcharacters.net/wp-content/uploads/La-Vaca-Saturno-Saturnita-Official-Italian-Brainrot-Character-768x768.webp"},
+        {"label": "v2_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/8/8b/La_Vaca_Saturno_Saturnita.png/revision/latest"},
+        {"label": "v3_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/c/c8/La_Vaca_%28Render%29.png/revision/latest"},
+        {"label": "v4_fandom3", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/e/e2/Saturnita.png/revision/latest"},
+        {"label": "v5_fandom4", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/0/0a/Vaca_full.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "Girafa Celeste",
+      "arts": [
+        {"label": "v1_brainrotchars", "url": "https://brainrotcharacters.net/wp-content/uploads/Girafa-Celeste-Official-Italian-Brainrot-Character-768x768.webp"},
+        {"label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Giraffa_Celeste.jpg"},
+        {"label": "v3_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/5/59/Girafa_Celeste.png/revision/latest"},
+        {"label": "v4_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/3/39/Girafa_%28Render%29.png/revision/latest"},
+        {"label": "v5_fandom3", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/e/e9/Giraffa.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "Tralalero Tralala",
+      "arts": [
+        {"label": "v1_brainrotchars", "url": "https://brainrotcharacters.net/wp-content/uploads/2026/04/Tralalero-Tralala-Official-Italian-Brainrot-Character-Shark-Meme-768x768.webp"},
+        {"label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Tralalero_Tralala.webp"},
+        {"label": "v3_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/a/ab/Tralalero_Tralala.png/revision/latest"},
+        {"label": "v4_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/0/00/Tralalero_tralala_render.png/revision/latest"},
+        {"label": "v5_fandom3", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/f/f9/Tralalero_full.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "Frulli Frulla",
+      "arts": [
+        {"label": "v1_brainrotchars", "url": "https://brainrotcharacters.net/wp-content/uploads/Frulli-Frulla-Official-Italian-Brainrot-Character-768x768.webp"},
+        {"label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Frulli_Frulla.jpg"},
+        {"label": "v3_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/7/73/Frulli_Frulla.png/revision/latest"},
+        {"label": "v4_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/5/51/Frulli_%28Render%29.png/revision/latest"},
+        {"label": "v5_fandom3", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/2/2d/Frulla_full.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "U Din Din Din Din Dun",
+      "arts": [
+        {"label": "v1_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Udin_din_din_din_dun.jpg"},
+        {"label": "v2_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/e/e9/Udin_din_din_dun.png/revision/latest"},
+        {"label": "v3_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/3/39/UDin_%28Render%29.png/revision/latest"},
+        {"label": "v4_brainrotchars", "url": "https://brainrotcharacters.net/wp-content/uploads/U-Din-Din-Din-Dun-Ma-Din-Din-Din-Dun-Official-Italian-Brainrot-Character-768x768.webp"},
+        {"label": "v5_fandom3", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/7/70/UDinDin.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "Merluzzini Marraquetini",
+      "arts": [
+        {"label": "v1_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Merluzzini_Marraquetini.png"},
+        {"label": "v2_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/5/5a/Merluzzini_Marraquetini.png/revision/latest"},
+        {"label": "v3_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/e/ef/Merluzzini_%28Render%29.png/revision/latest"},
+        {"label": "v4_fandom3", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/a/a1/Marraquetini.png/revision/latest"},
+        {"label": "v5_fandom4", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/0/0c/Merluzzini_full.png/revision/latest"}
+      ]
+    },
+    {
+      "name": "Ecco Cavallo Virtuoso",
+      "arts": [
+        {"label": "v1_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ecco_Cavallo_Virtuoso.webp"},
+        {"label": "v2_fandom", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/e/e9/Ecco_Cavallo.png/revision/latest"},
+        {"label": "v3_fandom2", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/5/5b/Cavallo_%28Render%29.png/revision/latest"},
+        {"label": "v4_fandom3", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/0/09/EccoCavallo.png/revision/latest"},
+        {"label": "v5_fandom4", "url": "https://static.wikia.nocookie.net/gametoons-among-us/images/3/3a/Virtuoso_full.png/revision/latest"}
+      ]
+    }
+  ],
+  "wikimedia_extras": [
+    {"name": "Bombardiro Crocodilo", "label": "v2_wikimedia_alt", "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Bombardiro_Crocodillo.jpg"},
+    {"name": "Bombardiro Crocodilo", "label": "v3_wikimedia_gatino", "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Bombardiro_gatino.webp"},
+    {"name": "Bombombini Gusini", "label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bombini_Gusini.webp"},
+    {"name": "Boneca Ambalabu", "label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Boneca_Ambalabu.jpg"},
+    {"name": "Brr Brr Patapim", "label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Brr_brr_patapim.jpg"},
+    {"name": "Cappuccino Assassino", "label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Cappucino_assasino.webp"},
+    {"name": "Chimpanzini Bananini", "label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/ChimpanziniBananini.webp"},
+    {"name": "Frigo Camelo", "label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Frigo_Camelo.png"},
+    {"name": "Frulli Frulla", "label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Frulli_Frulla.jpg"},
+    {"name": "Girafa Celeste", "label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Giraffa_Celeste.jpg"},
+    {"name": "Lirili Larila", "label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Liril%C3%AC_Laril%C3%A0.webp"},
+    {"name": "Tralalero Tralala", "label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Tralalero_Tralala.webp"},
+    {"name": "Trippi Troppi", "label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Trippi_Troppi_Italian_brainrot.png"},
+    {"name": "Trippi Troppi", "label": "v3_wikimedia2", "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Trippi_Troppi2.webp"},
+    {"name": "U Din Din Din Din Dun", "label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Udin_din_din_din_dun.jpg"},
+    {"name": "Merluzzini Marraquetini", "label": "v1_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Merluzzini_Marraquetini.png"},
+    {"name": "Ecco Cavallo Virtuoso", "label": "v1_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ecco_Cavallo_Virtuoso.webp"},
+    {"name": "Bobrito Bandito", "label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Bobrito_Bandito_screenshot.png"},
+    {"name": "Ballerina Cappuccina", "label": "v2_wikimedia", "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Ballerina_Cappuccina.png"}
+  ]
+}

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "tralalero_tralala",
+    "name": "Tralalero Tralala",
+    "file": "tralalero_tralala.webp",
+    "dir": "brainrot_collection/downloaded_artwork/tralalero_tralala",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/2026/04/Tralalero-Tralala-Official-Italian-Brainrot-Character-Shark-Meme-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "cappuccino_assassino",
+    "name": "Cappuccino Assassino",
+    "file": "cappuccino_assassino.webp",
+    "dir": "brainrot_collection/downloaded_artwork/cappuccino_assassino",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/2026/04/Cappuccino-Assassino-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "bombardiro_crocodilo",
+    "name": "Bombardiro Crocodilo",
+    "file": "bombardiro_crocodilo.webp",
+    "dir": "brainrot_collection/downloaded_artwork/bombardiro_crocodilo",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/2026/04/Bombardiro-Crocodilo-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "chimpanzini_bananini",
+    "name": "Chimpanzini Bananini",
+    "file": "chimpanzini_bananini.webp",
+    "dir": "brainrot_collection/downloaded_artwork/chimpanzini_bananini",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/2026/04/Chimpanzini-Bananini-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "tung_tung_tung_sahur",
+    "name": "Tung Tung Tung Sahur",
+    "file": "tung_tung_tung_sahur.webp",
+    "dir": "brainrot_collection/downloaded_artwork/tung_tung_tung_sahur",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/2026/04/Tung-Tung-Tung-Sahur-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "bananita_dolfinita",
+    "name": "Bananita Dolfinita",
+    "file": "bananita_dolfinita.webp",
+    "dir": "brainrot_collection/downloaded_artwork/bananita_dolfinita",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Bananita-Dolfinita-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "frigo_camelo",
+    "name": "Frigo Camelo",
+    "file": "frigo_camelo.webp",
+    "dir": "brainrot_collection/downloaded_artwork/frigo_camelo",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Frigo-Camelo-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "bobrito_bandito",
+    "name": "Bobrito Bandito",
+    "file": "bobrito_bandito.webp",
+    "dir": "brainrot_collection/downloaded_artwork/bobrito_bandito",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Bobritto-Bandito-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "la_vaca_saturno_saturnita",
+    "name": "La Vaca Saturno Saturnita",
+    "file": "la_vaca_saturno_saturnita.webp",
+    "dir": "brainrot_collection/downloaded_artwork/la_vaca_saturno_saturnita",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/La-Vaca-Saturno-Saturnita-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "brr_brr_patapim",
+    "name": "Brr Brr Patapim",
+    "file": "brr_brr_patapim.webp",
+    "dir": "brainrot_collection/downloaded_artwork/brr_brr_patapim",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Brr-Brr-Patapim-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "ta_ta_ta_sahur",
+    "name": "Ta Ta Ta Sahur",
+    "file": "ta_ta_ta_sahur.webp",
+    "dir": "brainrot_collection/downloaded_artwork/ta_ta_ta_sahur",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Ta-Ta-Ta-Sahur-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "elefantini_strawberryni",
+    "name": "Elefantini Strawberryni",
+    "file": "elefantini_strawberryni.webp",
+    "dir": "brainrot_collection/downloaded_artwork/elefantini_strawberryni",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Elefantini-Strawberryni-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "orcalero_orcala",
+    "name": "Orcalero Orcala",
+    "file": "orcalero_orcala.webp",
+    "dir": "brainrot_collection/downloaded_artwork/orcalero_orcala",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Orcalero-Orcala-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "trippi_troppi",
+    "name": "Trippi Troppi",
+    "file": "trippi_troppi.webp",
+    "dir": "brainrot_collection/downloaded_artwork/trippi_troppi",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Trippi-Troppi-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "los_tralaleritos",
+    "name": "Los Tralaleritos",
+    "file": "los_tralaleritos.webp",
+    "dir": "brainrot_collection/downloaded_artwork/los_tralaleritos",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Los-Tralaleritos-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "dolpalero_dalfala",
+    "name": "Dolpalero Dalfala",
+    "file": "dolpalero_dalfala.webp",
+    "dir": "brainrot_collection/downloaded_artwork/dolpalero_dalfala",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Dolpalero-Dalfala-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "bombombini_gusini",
+    "name": "Bombombini Gusini",
+    "file": "bombombini_gusini.webp",
+    "dir": "brainrot_collection/downloaded_artwork/bombombini_gusini",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Bombombini-Gusini-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "nuclearo_dinossauro",
+    "name": "Nuclearo Dinossauro",
+    "file": "nuclearo_dinossauro.webp",
+    "dir": "brainrot_collection/downloaded_artwork/nuclearo_dinossauro",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Nuclearo-Dinossauro-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "ballerina_cappuccina",
+    "name": "Ballerina Cappuccina",
+    "file": "ballerina_cappuccina.webp",
+    "dir": "brainrot_collection/downloaded_artwork/ballerina_cappuccina",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Ballerina-Cappuccina-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "taco_bell_campaniro",
+    "name": "Taco Bell Campaniro",
+    "file": "taco_bell_campaniro.webp",
+    "dir": "brainrot_collection/downloaded_artwork/taco_bell_campaniro",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/taco-bell-campaniro-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "lasagnito_pup",
+    "name": "Lasagnito Pup",
+    "file": "lasagnito_pup.webp",
+    "dir": "brainrot_collection/downloaded_artwork/lasagnito_pup",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/lasagnito-pup-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "coca_colino_frizzelino",
+    "name": "Coca-Colino Frizzelino",
+    "file": "coca_colino_frizzelino.webp",
+    "dir": "brainrot_collection/downloaded_artwork/coca_colino_frizzelino",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/coca-colino-frizzelino-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "sphinxelino_rockelino",
+    "name": "Sphinxelino Rockelino",
+    "file": "sphinxelino_rockelino.webp",
+    "dir": "brainrot_collection/downloaded_artwork/sphinxelino_rockelino",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/shyinxelino-rockelino-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "cucumber_hammerino",
+    "name": "Cucumber Hammerino",
+    "file": "cucumber_hammerino.webp",
+    "dir": "brainrot_collection/downloaded_artwork/cucumber_hammerino",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/cucumber-hammerino-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "cheese_rattatino",
+    "name": "Cheese Rattatino",
+    "file": "cheese_rattatino.webp",
+    "dir": "brainrot_collection/downloaded_artwork/cheese_rattatino",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/cheese-rattatino-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "carrotino_rabbiti",
+    "name": "Carrotino Rabbiti",
+    "file": "carrotino_rabbiti.webp",
+    "dir": "brainrot_collection/downloaded_artwork/carrotino_rabbiti",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/carrotino-rabbiti-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "teatrino_sbaglino",
+    "name": "Teatrino Sbaglino",
+    "file": "teatrino_sbaglino.webp",
+    "dir": "brainrot_collection/downloaded_artwork/teatrino_sbaglino",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/teatrino-sbaglino-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "cukababra",
+    "name": "Cukababra",
+    "file": "cukababra.webp",
+    "dir": "brainrot_collection/downloaded_artwork/cukababra",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/cukababra-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "homeworkini_skoolini",
+    "name": "Homeworkini Skoolini",
+    "file": "homeworkini_skoolini.webp",
+    "dir": "brainrot_collection/downloaded_artwork/homeworkini_skoolini",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/homeworkini-skoolini-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "pizza_pepperonini",
+    "name": "Pizza Pepperonini",
+    "file": "pizza_pepperonini.webp",
+    "dir": "brainrot_collection/downloaded_artwork/pizza_pepperonini",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/pizza-pepperonini-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "chipotle_burritino",
+    "name": "Chipotle Burritino",
+    "file": "chipotle_burritino.webp",
+    "dir": "brainrot_collection/downloaded_artwork/chipotle_burritino",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/chipotle-burritino-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "mcdonalds_hamburguerini",
+    "name": "Mcdonalds Hamburguerini",
+    "file": "mcdonalds_hamburguerini.webp",
+    "dir": "brainrot_collection/downloaded_artwork/mcdonalds_hamburguerini",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/mcdonalds-hamburguerini-payasito-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "tor_mai_ke_chodo",
+    "name": "Tor Mai Ke Chodo",
+    "file": "tor_mai_ke_chodo.webp",
+    "dir": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/tor-mai-ke-chodo-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "barbie_bambola_cabriolettina",
+    "name": "Barbie Bambola Cabriolettina",
+    "file": "barbie_bambola_cabriolettina.webp",
+    "dir": "brainrot_collection/downloaded_artwork/barbie_bambola_cabriolettina",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Barbie-Bambola-Cabriolettina-Community-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "snake_serpentini_bananini",
+    "name": "Snake Serpentini Bananini",
+    "file": "snake_serpentini_bananini.webp",
+    "dir": "brainrot_collection/downloaded_artwork/snake_serpentini_bananini",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/snake-serpentini-bananini-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "sneaknoggin",
+    "name": "Sneaknoggin",
+    "file": "sneaknoggin.webp",
+    "dir": "brainrot_collection/downloaded_artwork/sneaknoggin",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/sneaknoggin-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "spaghettino_malfunziono",
+    "name": "Spaghettino Malfunziono",
+    "file": "spaghettino_malfunziono.webp",
+    "dir": "brainrot_collection/downloaded_artwork/spaghettino_malfunziono",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/spaghettino-malfunziono-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "mozzarello_confusione",
+    "name": "Mozzarello Confusione",
+    "file": "mozzarello_confusione.webp",
+    "dir": "brainrot_collection/downloaded_artwork/mozzarello_confusione",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/mozzarello-confusione-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "chick_fil_a_pollonero",
+    "name": "Chick Fil A Pollonero",
+    "file": "chick_fil_a_pollonero.webp",
+    "dir": "brainrot_collection/downloaded_artwork/chick_fil_a_pollonero",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/chick-fil-a-pollonero-main-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "bird_bros",
+    "name": "Bird Bros",
+    "file": "bird_bros.webp",
+    "dir": "downloaded_artwork/bird_bros",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Bird-Bros-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "puffin_muffin",
+    "name": "Puffin Muffin",
+    "file": "puffin_muffin.webp",
+    "dir": "downloaded_artwork/puffin_muffin",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Puffin-Muffin-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "ball_bros",
+    "name": "Ball Bros",
+    "file": "ball_bros.webp",
+    "dir": "downloaded_artwork/ball_bros",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Ball-Bros-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "signore_carapace",
+    "name": "Signore Carapace",
+    "file": "signore_carapace.webp",
+    "dir": "downloaded_artwork/signore_carapace",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Signore-Carapace-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "burguro_and_fryuro",
+    "name": "Burguro and Fryuro",
+    "file": "burguro_and_fryuro.webp",
+    "dir": "downloaded_artwork/burguro_and_fryuro",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Burguro-and-Fryuro-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "dul_dul_dul",
+    "name": "Dul Dul Dul",
+    "file": "dul_dul_dul.webp",
+    "dir": "downloaded_artwork/dul_dul_dul",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Dul-Dul-Dul-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "dj_panda",
+    "name": "DJ Panda",
+    "file": "dj_panda.webp",
+    "dir": "downloaded_artwork/dj_panda",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/DJ-Panda-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "capitano_moby",
+    "name": "Capitano Moby",
+    "file": "capitano_moby.webp",
+    "dir": "downloaded_artwork/capitano_moby",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Capitano-Moby-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "lirili_larila",
+    "name": "Lirili Larila",
+    "file": "lirili_larila.webp",
+    "dir": "downloaded_artwork/lirili_larila",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Liril%C3%AC_Laril%C3%A0.webp",
+    "status": "ok"
+  },
+  {
+    "id": "boneca_ambalabu",
+    "name": "Boneca Ambalabu",
+    "file": "boneca_ambalabu.webp",
+    "dir": "downloaded_artwork/boneca_ambalabu",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Boneca-Ambalabu-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "burbaloni_luliloli",
+    "name": "Burbaloni Luliloli",
+    "file": "burbaloni_luliloli.webp",
+    "dir": "downloaded_artwork/burbaloni_luliloli",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Burbaloni-Luliloli-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "orangutini_ananasini",
+    "name": "Orangutini Ananasini",
+    "file": "orangutini_ananasini.webp",
+    "dir": "downloaded_artwork/orangutini_ananasini",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Orangutini-Ananasini-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "girafa_celeste",
+    "name": "Girafa Celeste",
+    "file": "girafa_celeste.webp",
+    "dir": "downloaded_artwork/girafa_celeste",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Girafa-Celeste-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "glorbo_fruttodrillo",
+    "name": "Glorbo Fruttodrillo",
+    "file": "glorbo_fruttodrillo.webp",
+    "dir": "downloaded_artwork/glorbo_fruttodrillo",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Glorbo-Fruttodrillo-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "cocofanto_elefanto",
+    "name": "Cocofanto Elefanto",
+    "file": "cocofanto_elefanto.webp",
+    "dir": "downloaded_artwork/cocofanto_elefanto",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Cocofanto-Elefanto-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "frulli_frulla",
+    "name": "Frulli Frulla",
+    "file": "frulli_frulla.webp",
+    "dir": "downloaded_artwork/frulli_frulla",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Frulli-Frulla-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "zibra_zubra_zibralini",
+    "name": "Zibra Zubra Zibralini",
+    "file": "zibra_zubra_zibralini.webp",
+    "dir": "downloaded_artwork/zibra_zubra_zibralini",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Zibra-Zubra-Zibralini-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "tigroligre_frutonni",
+    "name": "Tigroligre Frutonni",
+    "file": "tigroligre_frutonni.webp",
+    "dir": "downloaded_artwork/tigroligre_frutonni",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Tigroligre-Frutonni-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "blueberrinni_octopussini",
+    "name": "Blueberrinni Octopussini",
+    "file": "blueberrinni_octopussini.webp",
+    "dir": "downloaded_artwork/blueberrinni_octopussini",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Blueberrinni-Octopussini-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "rhino_toasterino",
+    "name": "Rhino Toasterino",
+    "file": "rhino_toasterino.webp",
+    "dir": "downloaded_artwork/rhino_toasterino",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Rhino-Toasterino-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  },
+  {
+    "id": "tracotucotulu_delapeladustuz",
+    "name": "Tracotucotulu Delapeladustuz",
+    "file": "tracotucotulu_delapeladustuz.webp",
+    "dir": "downloaded_artwork/tracotucotulu_delapeladustuz",
+    "source_url": "https://brainrotcharacters.net/wp-content/uploads/Tracotucotulu-Delapeladustuz-Official-Italian-Brainrot-Character-768x768.webp",
+    "status": "ok"
+  }
+]

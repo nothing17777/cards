@@ -1,0 +1,56 @@
+[
+  {
+    "code": "BRN",
+    "name": "Brainrot Origins",
+    "card_count": 600,
+    "description": "The original Italian Brainrot collection"
+  },
+  {
+    "code": "CLS",
+    "name": "Classic Brainrot",
+    "card_count": 180,
+    "description": "Classic characters in premium frames"
+  },
+  {
+    "code": "LGN",
+    "name": "Legendary Brainrot",
+    "card_count": 120,
+    "description": "Legendary mythical tier cards"
+  },
+  {
+    "code": "CSM",
+    "name": "Cosmic Brainrot",
+    "card_count": 120,
+    "description": "Cosmic-themed secret rare editions"
+  },
+  {
+    "code": "MTH",
+    "name": "Mythical Brainrot",
+    "card_count": 120,
+    "description": "Mythical galaxy foil collection"
+  },
+  {
+    "code": "EVL",
+    "name": "Evolution",
+    "card_count": 120,
+    "description": "Character evolution variants"
+  },
+  {
+    "code": "FUS",
+    "name": "Fusion",
+    "card_count": 120,
+    "description": "Fusion character editions"
+  },
+  {
+    "code": "SCR",
+    "name": "Secret Brainrot",
+    "card_count": 120,
+    "description": "Secret edition shatter foil cards"
+  },
+  {
+    "code": "GOD",
+    "name": "Godly",
+    "card_count": 120,
+    "description": "Godly tier premium collection"
+  }
+]

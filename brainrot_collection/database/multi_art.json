@@ -1,0 +1,2270 @@
+{
+  "tralalero_tralala": {
+    "name": "Tralalero Tralala",
+    "dir": "brainrot_collection/downloaded_artwork/tralalero_tralala",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/tralalero_tralala/tralalero_tralala.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/2026/04/Tralalero-Tralala-Official-Italian-Brainrot-Character-Shark-Meme-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/tralalero_tralala/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/tralalero_tralala/tralalero_tralala.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/tralalero_tralala/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/tralalero_tralala/tralalero_tralala.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/tralalero_tralala/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/tralalero_tralala/tralalero_tralala.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/tralalero_tralala/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/tralalero_tralala/tralalero_tralala.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "cappuccino_assassino": {
+    "name": "Cappuccino Assassino",
+    "dir": "brainrot_collection/downloaded_artwork/cappuccino_assassino",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/cappuccino_assassino/cappuccino_assassino.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/2026/04/Cappuccino-Assassino-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/cappuccino_assassino/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/cappuccino_assassino/cappuccino_assassino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/cappuccino_assassino/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/cappuccino_assassino/cappuccino_assassino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/cappuccino_assassino/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/cappuccino_assassino/cappuccino_assassino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/cappuccino_assassino/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/cappuccino_assassino/cappuccino_assassino.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "bombardiro_crocodilo": {
+    "name": "Bombardiro Crocodilo",
+    "dir": "brainrot_collection/downloaded_artwork/bombardiro_crocodilo",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/bombardiro_crocodilo/bombardiro_crocodilo.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/2026/04/Bombardiro-Crocodilo-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "v2_wikimedia_alt",
+        "path": "brainrot_collection/downloaded_artwork/bombardiro_crocodilo/v2_wikimedia_alt.jpg",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Bombardiro_Crocodillo.jpg",
+        "type": "download"
+      },
+      {
+        "label": "v3_wikimedia_gatino",
+        "path": "brainrot_collection/downloaded_artwork/bombardiro_crocodilo/v3_wikimedia_gatino.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Bombardiro_gatino.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/bombardiro_crocodilo/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/bombardiro_crocodilo/bombardiro_crocodilo.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/bombardiro_crocodilo/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/bombardiro_crocodilo/bombardiro_crocodilo.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "chimpanzini_bananini": {
+    "name": "Chimpanzini Bananini",
+    "dir": "brainrot_collection/downloaded_artwork/chimpanzini_bananini",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/chimpanzini_bananini/chimpanzini_bananini.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/2026/04/Chimpanzini-Bananini-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "v2_wikimedia",
+        "path": "brainrot_collection/downloaded_artwork/chimpanzini_bananini/v2_wikimedia.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/9/96/ChimpanziniBananini.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/chimpanzini_bananini/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/chimpanzini_bananini/chimpanzini_bananini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/chimpanzini_bananini/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/chimpanzini_bananini/chimpanzini_bananini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/chimpanzini_bananini/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/chimpanzini_bananini/chimpanzini_bananini.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "tung_tung_tung_sahur": {
+    "name": "Tung Tung Tung Sahur",
+    "dir": "brainrot_collection/downloaded_artwork/tung_tung_tung_sahur",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/tung_tung_tung_sahur/tung_tung_tung_sahur.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/2026/04/Tung-Tung-Tung-Sahur-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/tung_tung_tung_sahur/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/tung_tung_tung_sahur/tung_tung_tung_sahur.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/tung_tung_tung_sahur/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/tung_tung_tung_sahur/tung_tung_tung_sahur.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/tung_tung_tung_sahur/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/tung_tung_tung_sahur/tung_tung_tung_sahur.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/tung_tung_tung_sahur/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/tung_tung_tung_sahur/tung_tung_tung_sahur.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "bananita_dolfinita": {
+    "name": "Bananita Dolfinita",
+    "dir": "brainrot_collection/downloaded_artwork/bananita_dolfinita",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/bananita_dolfinita/bananita_dolfinita.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Bananita-Dolfinita-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/bananita_dolfinita/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/bananita_dolfinita/bananita_dolfinita.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/bananita_dolfinita/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/bananita_dolfinita/bananita_dolfinita.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/bananita_dolfinita/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/bananita_dolfinita/bananita_dolfinita.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/bananita_dolfinita/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/bananita_dolfinita/bananita_dolfinita.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "frigo_camelo": {
+    "name": "Frigo Camelo",
+    "dir": "brainrot_collection/downloaded_artwork/frigo_camelo",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/frigo_camelo/frigo_camelo.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Frigo-Camelo-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/frigo_camelo/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/frigo_camelo/frigo_camelo.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/frigo_camelo/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/frigo_camelo/frigo_camelo.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/frigo_camelo/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/frigo_camelo/frigo_camelo.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/frigo_camelo/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/frigo_camelo/frigo_camelo.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "bobrito_bandito": {
+    "name": "Bobrito Bandito",
+    "dir": "brainrot_collection/downloaded_artwork/bobrito_bandito",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/bobrito_bandito/bobrito_bandito.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Bobritto-Bandito-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/bobrito_bandito/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/bobrito_bandito/bobrito_bandito.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/bobrito_bandito/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/bobrito_bandito/bobrito_bandito.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/bobrito_bandito/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/bobrito_bandito/bobrito_bandito.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/bobrito_bandito/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/bobrito_bandito/bobrito_bandito.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "la_vaca_saturno_saturnita": {
+    "name": "La Vaca Saturno Saturnita",
+    "dir": "brainrot_collection/downloaded_artwork/la_vaca_saturno_saturnita",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/la_vaca_saturno_saturnita/la_vaca_saturno_saturnita.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/La-Vaca-Saturno-Saturnita-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/la_vaca_saturno_saturnita/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/la_vaca_saturno_saturnita/la_vaca_saturno_saturnita.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/la_vaca_saturno_saturnita/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/la_vaca_saturno_saturnita/la_vaca_saturno_saturnita.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/la_vaca_saturno_saturnita/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/la_vaca_saturno_saturnita/la_vaca_saturno_saturnita.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/la_vaca_saturno_saturnita/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/la_vaca_saturno_saturnita/la_vaca_saturno_saturnita.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "brr_brr_patapim": {
+    "name": "Brr Brr Patapim",
+    "dir": "brainrot_collection/downloaded_artwork/brr_brr_patapim",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/brr_brr_patapim/brr_brr_patapim.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Brr-Brr-Patapim-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "v2_wikimedia",
+        "path": "brainrot_collection/downloaded_artwork/brr_brr_patapim/v2_wikimedia.jpg",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/1/14/Brr_brr_patapim.jpg",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/brr_brr_patapim/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/brr_brr_patapim/brr_brr_patapim.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/brr_brr_patapim/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/brr_brr_patapim/brr_brr_patapim.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/brr_brr_patapim/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/brr_brr_patapim/brr_brr_patapim.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "ta_ta_ta_sahur": {
+    "name": "Ta Ta Ta Sahur",
+    "dir": "brainrot_collection/downloaded_artwork/ta_ta_ta_sahur",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/ta_ta_ta_sahur/ta_ta_ta_sahur.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Ta-Ta-Ta-Sahur-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/ta_ta_ta_sahur/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/ta_ta_ta_sahur/ta_ta_ta_sahur.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/ta_ta_ta_sahur/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/ta_ta_ta_sahur/ta_ta_ta_sahur.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/ta_ta_ta_sahur/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/ta_ta_ta_sahur/ta_ta_ta_sahur.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/ta_ta_ta_sahur/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/ta_ta_ta_sahur/ta_ta_ta_sahur.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "elefantini_strawberryni": {
+    "name": "Elefantini Strawberryni",
+    "dir": "brainrot_collection/downloaded_artwork/elefantini_strawberryni",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/elefantini_strawberryni/elefantini_strawberryni.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Elefantini-Strawberryni-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/elefantini_strawberryni/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/elefantini_strawberryni/elefantini_strawberryni.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/elefantini_strawberryni/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/elefantini_strawberryni/elefantini_strawberryni.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/elefantini_strawberryni/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/elefantini_strawberryni/elefantini_strawberryni.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/elefantini_strawberryni/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/elefantini_strawberryni/elefantini_strawberryni.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "orcalero_orcala": {
+    "name": "Orcalero Orcala",
+    "dir": "brainrot_collection/downloaded_artwork/orcalero_orcala",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/orcalero_orcala/orcalero_orcala.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Orcalero-Orcala-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/orcalero_orcala/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/orcalero_orcala/orcalero_orcala.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/orcalero_orcala/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/orcalero_orcala/orcalero_orcala.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/orcalero_orcala/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/orcalero_orcala/orcalero_orcala.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/orcalero_orcala/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/orcalero_orcala/orcalero_orcala.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "trippi_troppi": {
+    "name": "Trippi Troppi",
+    "dir": "brainrot_collection/downloaded_artwork/trippi_troppi",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/trippi_troppi/trippi_troppi.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Trippi-Troppi-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/trippi_troppi/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/trippi_troppi/trippi_troppi.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/trippi_troppi/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/trippi_troppi/trippi_troppi.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/trippi_troppi/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/trippi_troppi/trippi_troppi.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/trippi_troppi/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/trippi_troppi/trippi_troppi.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "los_tralaleritos": {
+    "name": "Los Tralaleritos",
+    "dir": "brainrot_collection/downloaded_artwork/los_tralaleritos",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/los_tralaleritos/los_tralaleritos.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Los-Tralaleritos-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/los_tralaleritos/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/los_tralaleritos/los_tralaleritos.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/los_tralaleritos/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/los_tralaleritos/los_tralaleritos.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/los_tralaleritos/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/los_tralaleritos/los_tralaleritos.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/los_tralaleritos/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/los_tralaleritos/los_tralaleritos.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "dolpalero_dalfala": {
+    "name": "Dolpalero Dalfala",
+    "dir": "brainrot_collection/downloaded_artwork/dolpalero_dalfala",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/dolpalero_dalfala/dolpalero_dalfala.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Dolpalero-Dalfala-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/dolpalero_dalfala/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/dolpalero_dalfala/dolpalero_dalfala.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/dolpalero_dalfala/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/dolpalero_dalfala/dolpalero_dalfala.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/dolpalero_dalfala/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/dolpalero_dalfala/dolpalero_dalfala.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/dolpalero_dalfala/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/dolpalero_dalfala/dolpalero_dalfala.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "bombombini_gusini": {
+    "name": "Bombombini Gusini",
+    "dir": "brainrot_collection/downloaded_artwork/bombombini_gusini",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/bombombini_gusini/bombombini_gusini.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Bombombini-Gusini-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "v2_wikimedia",
+        "path": "brainrot_collection/downloaded_artwork/bombombini_gusini/v2_wikimedia.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Bombini_Gusini.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/bombombini_gusini/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/bombombini_gusini/bombombini_gusini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/bombombini_gusini/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/bombombini_gusini/bombombini_gusini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/bombombini_gusini/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/bombombini_gusini/bombombini_gusini.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "nuclearo_dinossauro": {
+    "name": "Nuclearo Dinossauro",
+    "dir": "brainrot_collection/downloaded_artwork/nuclearo_dinossauro",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/nuclearo_dinossauro/nuclearo_dinossauro.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Nuclearo-Dinossauro-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/nuclearo_dinossauro/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/nuclearo_dinossauro/nuclearo_dinossauro.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/nuclearo_dinossauro/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/nuclearo_dinossauro/nuclearo_dinossauro.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/nuclearo_dinossauro/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/nuclearo_dinossauro/nuclearo_dinossauro.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/nuclearo_dinossauro/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/nuclearo_dinossauro/nuclearo_dinossauro.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "ballerina_cappuccina": {
+    "name": "Ballerina Cappuccina",
+    "dir": "brainrot_collection/downloaded_artwork/ballerina_cappuccina",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/ballerina_cappuccina/ballerina_cappuccina.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Ballerina-Cappuccina-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "v2_wikimedia",
+        "path": "brainrot_collection/downloaded_artwork/ballerina_cappuccina/v2_wikimedia.png",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Ballerina_Cappuccina.png",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/ballerina_cappuccina/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/ballerina_cappuccina/ballerina_cappuccina.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/ballerina_cappuccina/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/ballerina_cappuccina/ballerina_cappuccina.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/ballerina_cappuccina/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/ballerina_cappuccina/ballerina_cappuccina.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "taco_bell_campaniro": {
+    "name": "Taco Bell Campaniro",
+    "dir": "brainrot_collection/downloaded_artwork/taco_bell_campaniro",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/taco_bell_campaniro/taco_bell_campaniro.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/taco-bell-campaniro-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/taco_bell_campaniro/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/taco_bell_campaniro/taco_bell_campaniro.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/taco_bell_campaniro/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/taco_bell_campaniro/taco_bell_campaniro.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/taco_bell_campaniro/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/taco_bell_campaniro/taco_bell_campaniro.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/taco_bell_campaniro/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/taco_bell_campaniro/taco_bell_campaniro.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "lasagnito_pup": {
+    "name": "Lasagnito Pup",
+    "dir": "brainrot_collection/downloaded_artwork/lasagnito_pup",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/lasagnito_pup/lasagnito_pup.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/lasagnito-pup-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/lasagnito_pup/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/lasagnito_pup/lasagnito_pup.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/lasagnito_pup/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/lasagnito_pup/lasagnito_pup.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/lasagnito_pup/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/lasagnito_pup/lasagnito_pup.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/lasagnito_pup/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/lasagnito_pup/lasagnito_pup.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "coca_colino_frizzelino": {
+    "name": "Coca-Colino Frizzelino",
+    "dir": "brainrot_collection/downloaded_artwork/coca_colino_frizzelino",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/coca_colino_frizzelino/coca_colino_frizzelino.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/coca-colino-frizzelino-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/coca_colino_frizzelino/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/coca_colino_frizzelino/coca_colino_frizzelino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/coca_colino_frizzelino/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/coca_colino_frizzelino/coca_colino_frizzelino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/coca_colino_frizzelino/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/coca_colino_frizzelino/coca_colino_frizzelino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/coca_colino_frizzelino/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/coca_colino_frizzelino/coca_colino_frizzelino.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "sphinxelino_rockelino": {
+    "name": "Sphinxelino Rockelino",
+    "dir": "brainrot_collection/downloaded_artwork/sphinxelino_rockelino",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/sphinxelino_rockelino/sphinxelino_rockelino.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/shyinxelino-rockelino-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/sphinxelino_rockelino/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/sphinxelino_rockelino/sphinxelino_rockelino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/sphinxelino_rockelino/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/sphinxelino_rockelino/sphinxelino_rockelino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/sphinxelino_rockelino/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/sphinxelino_rockelino/sphinxelino_rockelino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/sphinxelino_rockelino/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/sphinxelino_rockelino/sphinxelino_rockelino.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "cucumber_hammerino": {
+    "name": "Cucumber Hammerino",
+    "dir": "brainrot_collection/downloaded_artwork/cucumber_hammerino",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/cucumber_hammerino/cucumber_hammerino.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/cucumber-hammerino-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/cucumber_hammerino/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/cucumber_hammerino/cucumber_hammerino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/cucumber_hammerino/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/cucumber_hammerino/cucumber_hammerino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/cucumber_hammerino/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/cucumber_hammerino/cucumber_hammerino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/cucumber_hammerino/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/cucumber_hammerino/cucumber_hammerino.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "cheese_rattatino": {
+    "name": "Cheese Rattatino",
+    "dir": "brainrot_collection/downloaded_artwork/cheese_rattatino",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/cheese_rattatino/cheese_rattatino.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/cheese-rattatino-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/cheese_rattatino/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/cheese_rattatino/cheese_rattatino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/cheese_rattatino/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/cheese_rattatino/cheese_rattatino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/cheese_rattatino/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/cheese_rattatino/cheese_rattatino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/cheese_rattatino/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/cheese_rattatino/cheese_rattatino.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "carrotino_rabbiti": {
+    "name": "Carrotino Rabbiti",
+    "dir": "brainrot_collection/downloaded_artwork/carrotino_rabbiti",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/carrotino_rabbiti/carrotino_rabbiti.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/carrotino-rabbiti-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/carrotino_rabbiti/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/carrotino_rabbiti/carrotino_rabbiti.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/carrotino_rabbiti/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/carrotino_rabbiti/carrotino_rabbiti.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/carrotino_rabbiti/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/carrotino_rabbiti/carrotino_rabbiti.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/carrotino_rabbiti/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/carrotino_rabbiti/carrotino_rabbiti.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "teatrino_sbaglino": {
+    "name": "Teatrino Sbaglino",
+    "dir": "brainrot_collection/downloaded_artwork/teatrino_sbaglino",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/teatrino_sbaglino/teatrino_sbaglino.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/teatrino-sbaglino-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/teatrino_sbaglino/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/teatrino_sbaglino/teatrino_sbaglino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/teatrino_sbaglino/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/teatrino_sbaglino/teatrino_sbaglino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/teatrino_sbaglino/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/teatrino_sbaglino/teatrino_sbaglino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/teatrino_sbaglino/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/teatrino_sbaglino/teatrino_sbaglino.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "cukababra": {
+    "name": "Cukababra",
+    "dir": "brainrot_collection/downloaded_artwork/cukababra",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/cukababra/cukababra.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/cukababra-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/cukababra/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/cukababra/cukababra.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/cukababra/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/cukababra/cukababra.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/cukababra/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/cukababra/cukababra.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/cukababra/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/cukababra/cukababra.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "homeworkini_skoolini": {
+    "name": "Homeworkini Skoolini",
+    "dir": "brainrot_collection/downloaded_artwork/homeworkini_skoolini",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/homeworkini_skoolini/homeworkini_skoolini.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/homeworkini-skoolini-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/homeworkini_skoolini/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/homeworkini_skoolini/homeworkini_skoolini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/homeworkini_skoolini/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/homeworkini_skoolini/homeworkini_skoolini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/homeworkini_skoolini/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/homeworkini_skoolini/homeworkini_skoolini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/homeworkini_skoolini/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/homeworkini_skoolini/homeworkini_skoolini.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "pizza_pepperonini": {
+    "name": "Pizza Pepperonini",
+    "dir": "brainrot_collection/downloaded_artwork/pizza_pepperonini",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/pizza_pepperonini/pizza_pepperonini.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/pizza-pepperonini-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/pizza_pepperonini/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/pizza_pepperonini/pizza_pepperonini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/pizza_pepperonini/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/pizza_pepperonini/pizza_pepperonini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/pizza_pepperonini/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/pizza_pepperonini/pizza_pepperonini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/pizza_pepperonini/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/pizza_pepperonini/pizza_pepperonini.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "chipotle_burritino": {
+    "name": "Chipotle Burritino",
+    "dir": "brainrot_collection/downloaded_artwork/chipotle_burritino",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/chipotle_burritino/chipotle_burritino.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/chipotle-burritino-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/chipotle_burritino/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/chipotle_burritino/chipotle_burritino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/chipotle_burritino/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/chipotle_burritino/chipotle_burritino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/chipotle_burritino/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/chipotle_burritino/chipotle_burritino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/chipotle_burritino/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/chipotle_burritino/chipotle_burritino.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "mcdonalds_hamburguerini": {
+    "name": "Mcdonalds Hamburguerini",
+    "dir": "brainrot_collection/downloaded_artwork/mcdonalds_hamburguerini",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/mcdonalds_hamburguerini/mcdonalds_hamburguerini.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/mcdonalds-hamburguerini-payasito-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/mcdonalds_hamburguerini/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/mcdonalds_hamburguerini/mcdonalds_hamburguerini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/mcdonalds_hamburguerini/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/mcdonalds_hamburguerini/mcdonalds_hamburguerini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/mcdonalds_hamburguerini/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/mcdonalds_hamburguerini/mcdonalds_hamburguerini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/mcdonalds_hamburguerini/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/mcdonalds_hamburguerini/mcdonalds_hamburguerini.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "tor_mai_ke_chodo": {
+    "name": "Tor Mai Ke Chodo",
+    "dir": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/tor_mai_ke_chodo.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/tor-mai-ke-chodo-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/tor_mai_ke_chodo.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/tor_mai_ke_chodo.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/tor_mai_ke_chodo.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/tor_mai_ke_chodo.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "barbie_bambola_cabriolettina": {
+    "name": "Barbie Bambola Cabriolettina",
+    "dir": "brainrot_collection/downloaded_artwork/barbie_bambola_cabriolettina",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/barbie_bambola_cabriolettina/barbie_bambola_cabriolettina.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Barbie-Bambola-Cabriolettina-Community-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/barbie_bambola_cabriolettina/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/barbie_bambola_cabriolettina/barbie_bambola_cabriolettina.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/barbie_bambola_cabriolettina/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/barbie_bambola_cabriolettina/barbie_bambola_cabriolettina.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/barbie_bambola_cabriolettina/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/barbie_bambola_cabriolettina/barbie_bambola_cabriolettina.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/barbie_bambola_cabriolettina/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/barbie_bambola_cabriolettina/barbie_bambola_cabriolettina.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "snake_serpentini_bananini": {
+    "name": "Snake Serpentini Bananini",
+    "dir": "brainrot_collection/downloaded_artwork/snake_serpentini_bananini",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/snake_serpentini_bananini/snake_serpentini_bananini.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/snake-serpentini-bananini-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/snake_serpentini_bananini/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/snake_serpentini_bananini/snake_serpentini_bananini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/snake_serpentini_bananini/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/snake_serpentini_bananini/snake_serpentini_bananini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/snake_serpentini_bananini/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/snake_serpentini_bananini/snake_serpentini_bananini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/snake_serpentini_bananini/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/snake_serpentini_bananini/snake_serpentini_bananini.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "sneaknoggin": {
+    "name": "Sneaknoggin",
+    "dir": "brainrot_collection/downloaded_artwork/sneaknoggin",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/sneaknoggin/sneaknoggin.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/sneaknoggin-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/sneaknoggin/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/sneaknoggin/sneaknoggin.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/sneaknoggin/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/sneaknoggin/sneaknoggin.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/sneaknoggin/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/sneaknoggin/sneaknoggin.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/sneaknoggin/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/sneaknoggin/sneaknoggin.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "spaghettino_malfunziono": {
+    "name": "Spaghettino Malfunziono",
+    "dir": "brainrot_collection/downloaded_artwork/spaghettino_malfunziono",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/spaghettino_malfunziono/spaghettino_malfunziono.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/spaghettino-malfunziono-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/spaghettino_malfunziono/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/spaghettino_malfunziono/spaghettino_malfunziono.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/spaghettino_malfunziono/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/spaghettino_malfunziono/spaghettino_malfunziono.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/spaghettino_malfunziono/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/spaghettino_malfunziono/spaghettino_malfunziono.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/spaghettino_malfunziono/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/spaghettino_malfunziono/spaghettino_malfunziono.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "mozzarello_confusione": {
+    "name": "Mozzarello Confusione",
+    "dir": "brainrot_collection/downloaded_artwork/mozzarello_confusione",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/mozzarello_confusione/mozzarello_confusione.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/mozzarello-confusione-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/mozzarello_confusione/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/mozzarello_confusione/mozzarello_confusione.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/mozzarello_confusione/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/mozzarello_confusione/mozzarello_confusione.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/mozzarello_confusione/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/mozzarello_confusione/mozzarello_confusione.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/mozzarello_confusione/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/mozzarello_confusione/mozzarello_confusione.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "chick_fil_a_pollonero": {
+    "name": "Chick Fil A Pollonero",
+    "dir": "brainrot_collection/downloaded_artwork/chick_fil_a_pollonero",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/chick_fil_a_pollonero/chick_fil_a_pollonero.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/chick-fil-a-pollonero-main-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/chick_fil_a_pollonero/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/chick_fil_a_pollonero/chick_fil_a_pollonero.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/chick_fil_a_pollonero/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/chick_fil_a_pollonero/chick_fil_a_pollonero.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/chick_fil_a_pollonero/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/chick_fil_a_pollonero/chick_fil_a_pollonero.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/chick_fil_a_pollonero/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/chick_fil_a_pollonero/chick_fil_a_pollonero.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "bird_bros": {
+    "name": "Bird Bros",
+    "dir": "downloaded_artwork/bird_bros",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/bird_bros/bird_bros.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Bird-Bros-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/bird_bros/pil_top_view.png",
+        "source": "downloaded_artwork/bird_bros/bird_bros.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/bird_bros/pil_zoom.png",
+        "source": "downloaded_artwork/bird_bros/bird_bros.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/bird_bros/pil_warm.png",
+        "source": "downloaded_artwork/bird_bros/bird_bros.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/bird_bros/pil_cool.png",
+        "source": "downloaded_artwork/bird_bros/bird_bros.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "puffin_muffin": {
+    "name": "Puffin Muffin",
+    "dir": "downloaded_artwork/puffin_muffin",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/puffin_muffin/puffin_muffin.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Puffin-Muffin-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/puffin_muffin/pil_top_view.png",
+        "source": "downloaded_artwork/puffin_muffin/puffin_muffin.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/puffin_muffin/pil_zoom.png",
+        "source": "downloaded_artwork/puffin_muffin/puffin_muffin.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/puffin_muffin/pil_warm.png",
+        "source": "downloaded_artwork/puffin_muffin/puffin_muffin.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/puffin_muffin/pil_cool.png",
+        "source": "downloaded_artwork/puffin_muffin/puffin_muffin.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "ball_bros": {
+    "name": "Ball Bros",
+    "dir": "downloaded_artwork/ball_bros",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/ball_bros/ball_bros.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Ball-Bros-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/ball_bros/pil_top_view.png",
+        "source": "downloaded_artwork/ball_bros/ball_bros.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/ball_bros/pil_zoom.png",
+        "source": "downloaded_artwork/ball_bros/ball_bros.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/ball_bros/pil_warm.png",
+        "source": "downloaded_artwork/ball_bros/ball_bros.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/ball_bros/pil_cool.png",
+        "source": "downloaded_artwork/ball_bros/ball_bros.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "signore_carapace": {
+    "name": "Signore Carapace",
+    "dir": "downloaded_artwork/signore_carapace",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/signore_carapace/signore_carapace.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Signore-Carapace-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/signore_carapace/pil_top_view.png",
+        "source": "downloaded_artwork/signore_carapace/signore_carapace.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/signore_carapace/pil_zoom.png",
+        "source": "downloaded_artwork/signore_carapace/signore_carapace.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/signore_carapace/pil_warm.png",
+        "source": "downloaded_artwork/signore_carapace/signore_carapace.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/signore_carapace/pil_cool.png",
+        "source": "downloaded_artwork/signore_carapace/signore_carapace.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "burguro_and_fryuro": {
+    "name": "Burguro and Fryuro",
+    "dir": "downloaded_artwork/burguro_and_fryuro",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/burguro_and_fryuro/burguro_and_fryuro.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Burguro-and-Fryuro-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/burguro_and_fryuro/pil_top_view.png",
+        "source": "downloaded_artwork/burguro_and_fryuro/burguro_and_fryuro.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/burguro_and_fryuro/pil_zoom.png",
+        "source": "downloaded_artwork/burguro_and_fryuro/burguro_and_fryuro.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/burguro_and_fryuro/pil_warm.png",
+        "source": "downloaded_artwork/burguro_and_fryuro/burguro_and_fryuro.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/burguro_and_fryuro/pil_cool.png",
+        "source": "downloaded_artwork/burguro_and_fryuro/burguro_and_fryuro.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "dul_dul_dul": {
+    "name": "Dul Dul Dul",
+    "dir": "downloaded_artwork/dul_dul_dul",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/dul_dul_dul/dul_dul_dul.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Dul-Dul-Dul-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/dul_dul_dul/pil_top_view.png",
+        "source": "downloaded_artwork/dul_dul_dul/dul_dul_dul.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/dul_dul_dul/pil_zoom.png",
+        "source": "downloaded_artwork/dul_dul_dul/dul_dul_dul.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/dul_dul_dul/pil_warm.png",
+        "source": "downloaded_artwork/dul_dul_dul/dul_dul_dul.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/dul_dul_dul/pil_cool.png",
+        "source": "downloaded_artwork/dul_dul_dul/dul_dul_dul.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "dj_panda": {
+    "name": "DJ Panda",
+    "dir": "downloaded_artwork/dj_panda",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/dj_panda/dj_panda.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/DJ-Panda-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/dj_panda/pil_top_view.png",
+        "source": "downloaded_artwork/dj_panda/dj_panda.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/dj_panda/pil_zoom.png",
+        "source": "downloaded_artwork/dj_panda/dj_panda.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/dj_panda/pil_warm.png",
+        "source": "downloaded_artwork/dj_panda/dj_panda.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/dj_panda/pil_cool.png",
+        "source": "downloaded_artwork/dj_panda/dj_panda.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "capitano_moby": {
+    "name": "Capitano Moby",
+    "dir": "downloaded_artwork/capitano_moby",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/capitano_moby/capitano_moby.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Capitano-Moby-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/capitano_moby/pil_top_view.png",
+        "source": "downloaded_artwork/capitano_moby/capitano_moby.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/capitano_moby/pil_zoom.png",
+        "source": "downloaded_artwork/capitano_moby/capitano_moby.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/capitano_moby/pil_warm.png",
+        "source": "downloaded_artwork/capitano_moby/capitano_moby.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/capitano_moby/pil_cool.png",
+        "source": "downloaded_artwork/capitano_moby/capitano_moby.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "lirili_larila": {
+    "name": "Lirili Larila",
+    "dir": "downloaded_artwork/lirili_larila",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/lirili_larila/lirili_larila.webp",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Liril%C3%AC_Laril%C3%A0.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/lirili_larila/pil_top_view.png",
+        "source": "downloaded_artwork/lirili_larila/lirili_larila.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/lirili_larila/pil_zoom.png",
+        "source": "downloaded_artwork/lirili_larila/lirili_larila.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/lirili_larila/pil_warm.png",
+        "source": "downloaded_artwork/lirili_larila/lirili_larila.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/lirili_larila/pil_cool.png",
+        "source": "downloaded_artwork/lirili_larila/lirili_larila.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "boneca_ambalabu": {
+    "name": "Boneca Ambalabu",
+    "dir": "downloaded_artwork/boneca_ambalabu",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/boneca_ambalabu/boneca_ambalabu.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Boneca-Ambalabu-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "v2_wikimedia",
+        "path": "downloaded_artwork/boneca_ambalabu/v2_wikimedia.jpg",
+        "source": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Boneca_Ambalabu.jpg",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/boneca_ambalabu/pil_top_view.png",
+        "source": "downloaded_artwork/boneca_ambalabu/boneca_ambalabu.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/boneca_ambalabu/pil_zoom.png",
+        "source": "downloaded_artwork/boneca_ambalabu/boneca_ambalabu.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/boneca_ambalabu/pil_warm.png",
+        "source": "downloaded_artwork/boneca_ambalabu/boneca_ambalabu.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "burbaloni_luliloli": {
+    "name": "Burbaloni Luliloli",
+    "dir": "downloaded_artwork/burbaloni_luliloli",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/burbaloni_luliloli/burbaloni_luliloli.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Burbaloni-Luliloli-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/burbaloni_luliloli/pil_top_view.png",
+        "source": "downloaded_artwork/burbaloni_luliloli/burbaloni_luliloli.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/burbaloni_luliloli/pil_zoom.png",
+        "source": "downloaded_artwork/burbaloni_luliloli/burbaloni_luliloli.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/burbaloni_luliloli/pil_warm.png",
+        "source": "downloaded_artwork/burbaloni_luliloli/burbaloni_luliloli.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/burbaloni_luliloli/pil_cool.png",
+        "source": "downloaded_artwork/burbaloni_luliloli/burbaloni_luliloli.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "orangutini_ananasini": {
+    "name": "Orangutini Ananasini",
+    "dir": "downloaded_artwork/orangutini_ananasini",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/orangutini_ananasini/orangutini_ananasini.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Orangutini-Ananasini-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/orangutini_ananasini/pil_top_view.png",
+        "source": "downloaded_artwork/orangutini_ananasini/orangutini_ananasini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/orangutini_ananasini/pil_zoom.png",
+        "source": "downloaded_artwork/orangutini_ananasini/orangutini_ananasini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/orangutini_ananasini/pil_warm.png",
+        "source": "downloaded_artwork/orangutini_ananasini/orangutini_ananasini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/orangutini_ananasini/pil_cool.png",
+        "source": "downloaded_artwork/orangutini_ananasini/orangutini_ananasini.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "girafa_celeste": {
+    "name": "Girafa Celeste",
+    "dir": "downloaded_artwork/girafa_celeste",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/girafa_celeste/girafa_celeste.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Girafa-Celeste-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/girafa_celeste/pil_top_view.png",
+        "source": "downloaded_artwork/girafa_celeste/girafa_celeste.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/girafa_celeste/pil_zoom.png",
+        "source": "downloaded_artwork/girafa_celeste/girafa_celeste.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/girafa_celeste/pil_warm.png",
+        "source": "downloaded_artwork/girafa_celeste/girafa_celeste.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/girafa_celeste/pil_cool.png",
+        "source": "downloaded_artwork/girafa_celeste/girafa_celeste.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "glorbo_fruttodrillo": {
+    "name": "Glorbo Fruttodrillo",
+    "dir": "downloaded_artwork/glorbo_fruttodrillo",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/glorbo_fruttodrillo/glorbo_fruttodrillo.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Glorbo-Fruttodrillo-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/glorbo_fruttodrillo/pil_top_view.png",
+        "source": "downloaded_artwork/glorbo_fruttodrillo/glorbo_fruttodrillo.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/glorbo_fruttodrillo/pil_zoom.png",
+        "source": "downloaded_artwork/glorbo_fruttodrillo/glorbo_fruttodrillo.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/glorbo_fruttodrillo/pil_warm.png",
+        "source": "downloaded_artwork/glorbo_fruttodrillo/glorbo_fruttodrillo.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/glorbo_fruttodrillo/pil_cool.png",
+        "source": "downloaded_artwork/glorbo_fruttodrillo/glorbo_fruttodrillo.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "cocofanto_elefanto": {
+    "name": "Cocofanto Elefanto",
+    "dir": "downloaded_artwork/cocofanto_elefanto",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/cocofanto_elefanto/cocofanto_elefanto.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Cocofanto-Elefanto-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/cocofanto_elefanto/pil_top_view.png",
+        "source": "downloaded_artwork/cocofanto_elefanto/cocofanto_elefanto.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/cocofanto_elefanto/pil_zoom.png",
+        "source": "downloaded_artwork/cocofanto_elefanto/cocofanto_elefanto.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/cocofanto_elefanto/pil_warm.png",
+        "source": "downloaded_artwork/cocofanto_elefanto/cocofanto_elefanto.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/cocofanto_elefanto/pil_cool.png",
+        "source": "downloaded_artwork/cocofanto_elefanto/cocofanto_elefanto.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "frulli_frulla": {
+    "name": "Frulli Frulla",
+    "dir": "downloaded_artwork/frulli_frulla",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/frulli_frulla/frulli_frulla.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Frulli-Frulla-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/frulli_frulla/pil_top_view.png",
+        "source": "downloaded_artwork/frulli_frulla/frulli_frulla.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/frulli_frulla/pil_zoom.png",
+        "source": "downloaded_artwork/frulli_frulla/frulli_frulla.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/frulli_frulla/pil_warm.png",
+        "source": "downloaded_artwork/frulli_frulla/frulli_frulla.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/frulli_frulla/pil_cool.png",
+        "source": "downloaded_artwork/frulli_frulla/frulli_frulla.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "zibra_zubra_zibralini": {
+    "name": "Zibra Zubra Zibralini",
+    "dir": "downloaded_artwork/zibra_zubra_zibralini",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/zibra_zubra_zibralini/zibra_zubra_zibralini.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Zibra-Zubra-Zibralini-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/zibra_zubra_zibralini/pil_top_view.png",
+        "source": "downloaded_artwork/zibra_zubra_zibralini/zibra_zubra_zibralini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/zibra_zubra_zibralini/pil_zoom.png",
+        "source": "downloaded_artwork/zibra_zubra_zibralini/zibra_zubra_zibralini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/zibra_zubra_zibralini/pil_warm.png",
+        "source": "downloaded_artwork/zibra_zubra_zibralini/zibra_zubra_zibralini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/zibra_zubra_zibralini/pil_cool.png",
+        "source": "downloaded_artwork/zibra_zubra_zibralini/zibra_zubra_zibralini.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "tigroligre_frutonni": {
+    "name": "Tigroligre Frutonni",
+    "dir": "downloaded_artwork/tigroligre_frutonni",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/tigroligre_frutonni/tigroligre_frutonni.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Tigroligre-Frutonni-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/tigroligre_frutonni/pil_top_view.png",
+        "source": "downloaded_artwork/tigroligre_frutonni/tigroligre_frutonni.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/tigroligre_frutonni/pil_zoom.png",
+        "source": "downloaded_artwork/tigroligre_frutonni/tigroligre_frutonni.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/tigroligre_frutonni/pil_warm.png",
+        "source": "downloaded_artwork/tigroligre_frutonni/tigroligre_frutonni.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/tigroligre_frutonni/pil_cool.png",
+        "source": "downloaded_artwork/tigroligre_frutonni/tigroligre_frutonni.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "blueberrinni_octopussini": {
+    "name": "Blueberrinni Octopussini",
+    "dir": "downloaded_artwork/blueberrinni_octopussini",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/blueberrinni_octopussini/blueberrinni_octopussini.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Blueberrinni-Octopussini-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/blueberrinni_octopussini/pil_top_view.png",
+        "source": "downloaded_artwork/blueberrinni_octopussini/blueberrinni_octopussini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/blueberrinni_octopussini/pil_zoom.png",
+        "source": "downloaded_artwork/blueberrinni_octopussini/blueberrinni_octopussini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/blueberrinni_octopussini/pil_warm.png",
+        "source": "downloaded_artwork/blueberrinni_octopussini/blueberrinni_octopussini.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/blueberrinni_octopussini/pil_cool.png",
+        "source": "downloaded_artwork/blueberrinni_octopussini/blueberrinni_octopussini.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "rhino_toasterino": {
+    "name": "Rhino Toasterino",
+    "dir": "downloaded_artwork/rhino_toasterino",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/rhino_toasterino/rhino_toasterino.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Rhino-Toasterino-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/rhino_toasterino/pil_top_view.png",
+        "source": "downloaded_artwork/rhino_toasterino/rhino_toasterino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/rhino_toasterino/pil_zoom.png",
+        "source": "downloaded_artwork/rhino_toasterino/rhino_toasterino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/rhino_toasterino/pil_warm.png",
+        "source": "downloaded_artwork/rhino_toasterino/rhino_toasterino.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/rhino_toasterino/pil_cool.png",
+        "source": "downloaded_artwork/rhino_toasterino/rhino_toasterino.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "tracotucotulu_delapeladustuz": {
+    "name": "Tracotucotulu Delapeladustuz",
+    "dir": "downloaded_artwork/tracotucotulu_delapeladustuz",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "downloaded_artwork/tracotucotulu_delapeladustuz/tracotucotulu_delapeladustuz.webp",
+        "source": "https://brainrotcharacters.net/wp-content/uploads/Tracotucotulu-Delapeladustuz-Official-Italian-Brainrot-Character-768x768.webp",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "downloaded_artwork/tracotucotulu_delapeladustuz/pil_top_view.png",
+        "source": "downloaded_artwork/tracotucotulu_delapeladustuz/tracotucotulu_delapeladustuz.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "downloaded_artwork/tracotucotulu_delapeladustuz/pil_zoom.png",
+        "source": "downloaded_artwork/tracotucotulu_delapeladustuz/tracotucotulu_delapeladustuz.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "downloaded_artwork/tracotucotulu_delapeladustuz/pil_warm.png",
+        "source": "downloaded_artwork/tracotucotulu_delapeladustuz/tracotucotulu_delapeladustuz.webp",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "downloaded_artwork/tracotucotulu_delapeladustuz/pil_cool.png",
+        "source": "downloaded_artwork/tracotucotulu_delapeladustuz/tracotucotulu_delapeladustuz.webp",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "u_din_din_din_din_dun": {
+    "name": "U Din Din Din Din Dun",
+    "dir": "brainrot_collection/downloaded_artwork/u_din_din_din_din_dun",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/u_din_din_din_din_dun/v1_wikimedia.jpg",
+        "source": "",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/u_din_din_din_din_dun/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/u_din_din_din_din_dun/v1_wikimedia.jpg",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/u_din_din_din_din_dun/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/u_din_din_din_din_dun/v1_wikimedia.jpg",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/u_din_din_din_din_dun/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/u_din_din_din_din_dun/v1_wikimedia.jpg",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/u_din_din_din_din_dun/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/u_din_din_din_din_dun/v1_wikimedia.jpg",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "merluzzini_marraquetini": {
+    "name": "Merluzzini Marraquetini",
+    "dir": "brainrot_collection/downloaded_artwork/merluzzini_marraquetini",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/merluzzini_marraquetini/v1_art.png",
+        "source": "",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/merluzzini_marraquetini/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/merluzzini_marraquetini/v1_art.png",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/merluzzini_marraquetini/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/merluzzini_marraquetini/v1_art.png",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/merluzzini_marraquetini/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/merluzzini_marraquetini/v1_art.png",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/merluzzini_marraquetini/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/merluzzini_marraquetini/v1_art.png",
+        "type": "pil_variant"
+      }
+    ]
+  },
+  "ecco_cavallo_virtuoso": {
+    "name": "Ecco Cavallo Virtuoso",
+    "dir": "brainrot_collection/downloaded_artwork/ecco_cavallo_virtuoso",
+    "arts": [
+      {
+        "label": "v1_base",
+        "path": "brainrot_collection/downloaded_artwork/ecco_cavallo_virtuoso/v1_art.png",
+        "source": "",
+        "type": "download"
+      },
+      {
+        "label": "pil_top_view",
+        "path": "brainrot_collection/downloaded_artwork/ecco_cavallo_virtuoso/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/ecco_cavallo_virtuoso/v1_art.png",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_zoom",
+        "path": "brainrot_collection/downloaded_artwork/ecco_cavallo_virtuoso/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/ecco_cavallo_virtuoso/v1_art.png",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_warm",
+        "path": "brainrot_collection/downloaded_artwork/ecco_cavallo_virtuoso/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/ecco_cavallo_virtuoso/v1_art.png",
+        "type": "pil_variant"
+      },
+      {
+        "label": "pil_cool",
+        "path": "brainrot_collection/downloaded_artwork/ecco_cavallo_virtuoso/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/ecco_cavallo_virtuoso/v1_art.png",
+        "type": "pil_variant"
+      }
+    ]
+  }
+}

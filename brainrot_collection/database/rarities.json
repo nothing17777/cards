@@ -1,0 +1,120 @@
+[
+  {
+    "name": "Common",
+    "dir": "common",
+    "foils": [],
+    "full_art": false,
+    "description": "Standard collectible card"
+  },
+  {
+    "name": "Uncommon",
+    "dir": "uncommon",
+    "foils": [],
+    "full_art": false,
+    "description": "Slightly enhanced card"
+  },
+  {
+    "name": "Rare",
+    "dir": "rare",
+    "foils": [
+      "silver"
+    ],
+    "full_art": false,
+    "description": "Premium artwork, silver foil"
+  },
+  {
+    "name": "Double Rare",
+    "dir": "double_rare",
+    "foils": [
+      "rainbow"
+    ],
+    "full_art": false,
+    "description": "Rainbow holographic foil"
+  },
+  {
+    "name": "Ultra Rare",
+    "dir": "ultra_rare",
+    "foils": [
+      "prismatic",
+      "starburst"
+    ],
+    "full_art": true,
+    "description": "Full-art prismatic foil"
+  },
+  {
+    "name": "Illustration Rare",
+    "dir": "illustration_rare",
+    "foils": [],
+    "full_art": true,
+    "description": "Unique illustration full-art"
+  },
+  {
+    "name": "Special Illustration Rare",
+    "dir": "special_illustration",
+    "foils": [
+      "shatter"
+    ],
+    "full_art": true,
+    "description": "Shattered glass foil full-art"
+  },
+  {
+    "name": "Secret Rare",
+    "dir": "secret_rare",
+    "foils": [
+      "gold",
+      "rainbow"
+    ],
+    "full_art": true,
+    "description": "Gold + rainbow foil full-art"
+  },
+  {
+    "name": "Hyper Rare",
+    "dir": "hyper_rare",
+    "foils": [
+      "gold",
+      "shatter"
+    ],
+    "full_art": true,
+    "description": "Gold + shattered glass full-art"
+  },
+  {
+    "name": "Mythical Rare",
+    "dir": "mythical",
+    "foils": [
+      "galaxy"
+    ],
+    "full_art": true,
+    "description": "Galaxy foil full-art"
+  },
+  {
+    "name": "Godly Rare",
+    "dir": "godly",
+    "foils": [
+      "rainbow",
+      "starburst"
+    ],
+    "full_art": true,
+    "description": "Rainbow + starburst full-art"
+  },
+  {
+    "name": "Secret Godly",
+    "dir": "secret_godly",
+    "foils": [
+      "galaxy",
+      "rainbow",
+      "gold"
+    ],
+    "full_art": true,
+    "description": "Galaxy + rainbow + gold triple foil"
+  },
+  {
+    "name": "Limited Edition",
+    "dir": "limited_edition",
+    "foils": [
+      "silver",
+      "shatter"
+    ],
+    "full_art": false,
+    "description": "Numbered limited edition"
+  }
+]

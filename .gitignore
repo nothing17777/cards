@@ -1,0 +1,5 @@
+__pycache__/
+.DS_Store
+._*
+# full-size generated cards: too big for git, rebuild with generate_cards.py
+brainrot_collection/cards/**/*.png

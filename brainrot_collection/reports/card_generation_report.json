@@ -1,0 +1,32 @@
+{
+  "total_characters": 60,
+  "total_cards": 1620,
+  "total_variants": 27,
+  "errors": 0,
+  "by_rarity": {
+    "Common": 120,
+    "Uncommon": 60,
+    "Rare": 180,
+    "Double Rare": 120,
+    "Ultra Rare": 240,
+    "Secret Rare": 240,
+    "Illustration Rare": 60,
+    "Special Illustration Rare": 60,
+    "Hyper Rare": 120,
+    "Mythical Rare": 120,
+    "Godly Rare": 120,
+    "Secret Godly": 180
+  },
+  "by_set": {
+    "Brainrot Origins": 600,
+    "Classic Brainrot": 180,
+    "Legendary Brainrot": 120,
+    "Cosmic Brainrot": 120,
+    "Mythical Brainrot": 120,
+    "Evolution": 120,
+    "Fusion": 120,
+    "Secret Brainrot": 120,
+    "Godly": 120
+  },
+  "error_list": []
+}
