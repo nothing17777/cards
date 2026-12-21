@@ -6,7 +6,7 @@
   make dj_panda --redo 5 12          redraw only slots 5 and 12 with a different result
   make --new "Pasta Falcone" --picture falcone.png --body flyer --look "a falcon made of penne pasta"
 
-Stop it any time; run it again and it carries on. Poses live in template/slots.json."""
+Stop it any time; run it again and it carries on. Shared poses live in template/slots.json, each character's own in template/signature_moves.txt."""
 import argparse, glob, json, os, random, re, shutil, subprocess, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -33,6 +33,53 @@ def write(data, *p):
 
 def raw(cid, slot): return path("characters", "raw", f"{cid}_{slot - 1:02d}.webp")
 def cut(cid, slot): return path("characters", "poses", f"{cid}_{slot - 1:02d}.webp")
+
+
+SIGNATURE = (8, 9, 14, 15, 19, 25, 26, 27)          # slots that show a character's own moves
+
+
+def signature_moves():
+    with open(path("template", "signature_moves.txt"), encoding="utf8") as f:
+        rows = [x.split(":", 1) for x in f if x.strip() and x[0] != "#"]
+    return {k.strip(): [m.strip() for m in v.split("|")] for k, v in rows}
+
+
+def plan_poses(cid, who, slots):
+    """The 27 poses of one character. The shark keeps the template's order. Everyone else gets their signature moves
+    on the rarest cards, and the shared poses in an order no other character of that body type has."""
+    body = who[cid]["body"]
+    shared = [s["pose"][body] for s in slots]
+    if cid == "tralalero_tralala":
+        return shared
+    k = [c for c in who if who[c]["body"] == body and c != "tralalero_tralala"].index(cid)
+    mix = random.Random(f"{body}{k // 27}").sample(shared, 27)
+    out = [mix[(n + k) % 27] for n in range(27)]
+    own = signature_moves().get(cid)
+    if own:
+        if len(own) != 8:
+            raise SystemExit(f"{cid} needs exactly 8 signature moves in template/signature_moves.txt")
+        for n, move in zip(SIGNATURE, own):
+            out[n - 1] = move
+    return out
+
+
+def keep_drawn(cid, body, plan, slots):
+    """If the pose order changed, move pictures that are already drawn to their new slots, so nothing is drawn twice."""
+    note = path("characters", "raw", cid + ".json")
+    have = {n for n in range(1, 28) if os.path.exists(raw(cid, n))}
+    old = json.load(open(note, encoding="utf8")) if os.path.exists(note) else [s["pose"][body] for s in slots]
+    if have and old != plan:
+        spare = path("characters", "raw", "unused")
+        os.makedirs(spare, exist_ok=True)
+        for n in have:
+            os.replace(raw(cid, n), os.path.join(spare, f"{cid}_was{n:02d}.webp"))
+            if os.path.exists(cut(cid, n)):
+                os.remove(cut(cid, n))
+        for n in range(1, 28):
+            if plan[n - 1] in old and old.index(plan[n - 1]) + 1 in have:
+                os.replace(os.path.join(spare, f"{cid}_was{old.index(plan[n - 1]) + 1:02d}.webp"), raw(cid, n))
+    os.makedirs(os.path.dirname(note), exist_ok=True)
+    json.dump(plan, open(note, "w", encoding="utf8"), ensure_ascii=False, indent=1)
 
 
 def source(cid, who):
@@ -72,9 +119,9 @@ def cutouts(files):
         im.crop(box).save(dst, quality=92)
 
 
-def prompt(who, slot):
+def prompt(who, pose):
     group = who.get("group", "")
-    return (f"Redraw this exact same character in a completely new pose: {group + ' ' if group else ''}{slot['pose'][who['body']]}. "
+    return (f"Redraw this exact same character in a completely new pose: {group + ' ' if group else ''}{pose}. "
             f"Dynamic, expressive, cartoonish. Keep the same face, body shape, number of legs and arms, colours, clothes and materials as the "
             f"reference: {who['look']}. Only one head{' each' if group else ''}, no extra limbs. Whole body visible with space around it, nothing cropped. "
             f"Plain flat light grey studio background, no floor objects, {RULES}")
@@ -157,7 +204,10 @@ def main():
     for k in range(0, len(ids), 4):                 # four at a time: loads the model less often, still shows results early
         group, t = ids[k:k + 4], time.time()
         print(f"{k + 1}-{k + len(group)} of {len(ids)}: {', '.join(group)}", flush=True)
-        draw([dict(ref=source(c, who[c]), out=raw(c, s["slot"]), prompt=prompt(who[c], s), again=bool(o.redo),
+        plan = {c: plan_poses(c, who, slots) for c in group}
+        for c in group:
+            keep_drawn(c, who[c]["body"], plan[c], slots)
+        draw([dict(ref=source(c, who[c]), out=raw(c, s["slot"]), prompt=prompt(who[c], plan[c][s["slot"] - 1]), again=bool(o.redo),
                    seed=random.randrange(10 ** 9) if o.redo else 1000 + (s["slot"] - 1) * 77)
               for c in group for s in slots if not o.redo or s["slot"] in o.redo])
         cutouts([(raw(c, n), cut(c, n)) for c in group for n in range(1, 28)

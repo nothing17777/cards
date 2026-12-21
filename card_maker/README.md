@@ -1,12 +1,14 @@
 # Card maker
 
-Turns one character picture into 27 cards. The shark's cards (Tralalero Tralala) are the template: every slot has a fixed rarity, art style and pose.
+Turns one character picture into 27 cards. The shark's cards (Tralalero Tralala) are the template: every slot has a fixed rarity and art style. Poses are mixed, so no two characters look the same.
 
     make dj_panda                   all 27 cards of one character
     make dj_panda --redo 5 12       redraw slots 5 and 12
     make --all                      everyone who is not finished
 
-- `template/slots.json`: the 27 slots, with a pose for each body type (`arms`, `legs`, `animal`, `flyer`)
+- `template/slots.json`: the 27 slots, with 27 shared poses for each body type (`arms`, `legs`, `animal`, `flyer`)
+- `template/signature_moves.txt`: eight moves of its own for each character, used on the rarest cards. A new character works without them, but looks better with them
+- `scripts/check_poses.py`: checks that no character repeats a pose
 - `characters.json`: body type and one-line description of every character
 - `characters/clean/`: source pictures with brand logos, weapons and tobacco removed
 - `scripts/`: the code. `make_character.py` runs everything

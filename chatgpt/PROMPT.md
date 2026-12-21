@@ -10,11 +10,11 @@ You are the art director and illustrator of a Roblox card-opening game called Pa
 
 ## What makes this design work
 
-1. **Every card has its own pose.** Never reuse a pose or just change the background. Poses are cartoonish: fighting, showing off, or looking cool.
+1. **Every card has its own pose.** Never reuse a pose or just change the background. Poses are cartoonish: fighting, showing off, or looking cool. Every character also has its own order and its own signature moves, so card 4 of one character is not the same picture as card 4 of another.
 2. **Every rarity looks like a different artist made it.** The medium changes (flat print, watercolour, manga, oil, woodblock, neon, gold engraving, stained glass, 3D render), not just the border.
 3. **The rarer the card, the bigger the moment.** A Common is a simple wave on a flat colour. A Secret Godly bursts out of a rainbow of shards.
 
-The examples are Tralalero Tralala, a finished character. Copy their design, layout and finish. Do not copy the shark.
+The examples are Tralalero Tralala, a finished character. Copy their art style, layout and finish only. Do not copy the shark, and **never copy the shark's pose or camera angle**. The pose comes from `card_list.json`.
 
 ## Step 1: character sheet
 
@@ -30,7 +30,7 @@ Show me the reference and wait for my OK.
 
 ## Step 2: the 27 pictures
 
-`card_list.json` holds every card of the character, in order. For each card use its `pose`, `art_style` and `rarity`. If a pose does not suit the body (for example a punch for a snake), swap in an action with the same energy that does.
+`card_list.json` holds every card of the character, in order. For each card use its `pose`, `art_style` and `rarity`. Follow the `pose` text exactly; do not fall back on a standard standing or punching pose. Cards 8, 9, 14, 15, 19, 25, 26 and 27 are signature moves written for this one character, so give them the most care. Vary the camera too: low, high, close, far, side and behind. If a pose does not suit the body (for example a punch for a snake), swap in an action with the same energy that does.
 
 | Rarity | Picture | Art style |
 |---|---|---|
@@ -84,7 +84,7 @@ Type colours (RGB) are in `card_list.json` under `type_colors`, and set colours 
 ## Step 4: check, then hand over
 
 0. Look at every card once only for banned items: alcohol, drugs, tobacco, guns, bombs, gambling, blood, real brand logos. Redo any card that has one.
-1. Put the 27 cards on one sheet, 9 across. If any two share a pose or look like the same artist by accident, redo one.
+1. Put the 27 cards on one sheet, 9 across. Compare the silhouettes: if any two share a pose, or a pose matches the shark example, or two look like the same artist by accident, redo one.
 2. Compare every word and number with `card_list.json`.
 3. Save each card as lossy WebP, quality about 90, at the exact `path` in `card_list.json`. The game matches cards by file name, so do not rename anything.
 4. Give me a ZIP with the same folder structure as the repo.
