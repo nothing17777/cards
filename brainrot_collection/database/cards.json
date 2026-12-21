@@ -14702,7 +14702,8 @@
     "file": "0865_Pugilino_Pizzarello_Standard_v1_base.png",
     "path": "brainrot_collection/cards/common/0865_Pugilino_Pizzarello_Standard_v1_base.png",
     "rarity_dir": "common",
-    "art_label": "v1_base"
+    "art_label": "v1_base",
+    "seed": 2005633239
   },
   {
     "card_number": 866,
@@ -14719,7 +14720,8 @@
     "file": "0866_Pugilino_Pizzarello_Standard_pil_top_view.png",
     "path": "brainrot_collection/cards/uncommon/0866_Pugilino_Pizzarello_Standard_pil_top_view.png",
     "rarity_dir": "uncommon",
-    "art_label": "pil_top_view"
+    "art_label": "pil_top_view",
+    "seed": 168288936
   },
   {
     "card_number": 867,
@@ -14736,7 +14738,8 @@
     "file": "0867_Pugilino_Pizzarello_Standard_pil_zoom.png",
     "path": "brainrot_collection/cards/rare/0867_Pugilino_Pizzarello_Standard_pil_zoom.png",
     "rarity_dir": "rare",
-    "art_label": "pil_zoom"
+    "art_label": "pil_zoom",
+    "seed": 1195191637
   },
   {
     "card_number": 868,
@@ -14753,7 +14756,8 @@
     "file": "0868_Pugilino_Pizzarello_Holographic_pil_warm.png",
     "path": "brainrot_collection/cards/double_rare/0868_Pugilino_Pizzarello_Holographic_pil_warm.png",
     "rarity_dir": "double_rare",
-    "art_label": "pil_warm"
+    "art_label": "pil_warm",
+    "seed": 2975881658
   },
   {
     "card_number": 869,
@@ -14770,7 +14774,8 @@
     "file": "0869_Pugilino_Pizzarello_Full_Art_pil_cool.png",
     "path": "brainrot_collection/cards/ultra_rare/0869_Pugilino_Pizzarello_Full_Art_pil_cool.png",
     "rarity_dir": "ultra_rare",
-    "art_label": "pil_cool"
+    "art_label": "pil_cool",
+    "seed": 2385662525
   },
   {
     "card_number": 870,
@@ -14787,7 +14792,8 @@
     "file": "0870_Pugilino_Pizzarello_Prismatic_v1_base.png",
     "path": "brainrot_collection/cards/ultra_rare/0870_Pugilino_Pizzarello_Prismatic_v1_base.png",
     "rarity_dir": "ultra_rare",
-    "art_label": "v1_base"
+    "art_label": "v1_base",
+    "seed": 3009194017
   },
   {
     "card_number": 871,
@@ -14804,7 +14810,8 @@
     "file": "0871_Pugilino_Pizzarello_Gold_Foil_pil_top_view.png",
     "path": "brainrot_collection/cards/secret_rare/0871_Pugilino_Pizzarello_Gold_Foil_pil_top_view.png",
     "rarity_dir": "secret_rare",
-    "art_label": "pil_top_view"
+    "art_label": "pil_top_view",
+    "seed": 1154022327
   },
   {
     "card_number": 872,
@@ -14821,7 +14828,8 @@
     "file": "0872_Pugilino_Pizzarello_Illustration_pil_zoom.png",
     "path": "brainrot_collection/cards/illustration_rare/0872_Pugilino_Pizzarello_Illustration_pil_zoom.png",
     "rarity_dir": "illustration_rare",
-    "art_label": "pil_zoom"
+    "art_label": "pil_zoom",
+    "seed": 202913418
   },
   {
     "card_number": 873,
@@ -14838,7 +14846,8 @@
     "file": "0873_Pugilino_Pizzarello_Special_Illustration_pil_warm.png",
     "path": "brainrot_collection/cards/special_illustration/0873_Pugilino_Pizzarello_Special_Illustration_pil_warm.png",
     "rarity_dir": "special_illustration",
-    "art_label": "pil_warm"
+    "art_label": "pil_warm",
+    "seed": 3187355116
   },
   {
     "card_number": 874,
@@ -14855,7 +14864,8 @@
     "file": "0874_Pugilino_Pizzarello_Hyper_pil_cool.png",
     "path": "brainrot_collection/cards/hyper_rare/0874_Pugilino_Pizzarello_Hyper_pil_cool.png",
     "rarity_dir": "hyper_rare",
-    "art_label": "pil_cool"
+    "art_label": "pil_cool",
+    "seed": 3314706832
   },
   {
     "card_number": 875,
@@ -14872,7 +14882,8 @@
     "file": "0875_Pugilino_Pizzarello_Classic_Standard_v1_base.png",
     "path": "brainrot_collection/cards/common/0875_Pugilino_Pizzarello_Classic_Standard_v1_base.png",
     "rarity_dir": "common",
-    "art_label": "v1_base"
+    "art_label": "v1_base",
+    "seed": 3394902829
   },
   {
     "card_number": 876,
@@ -14889,7 +14900,8 @@
     "file": "0876_Pugilino_Pizzarello_Classic_Rare_pil_top_view.png",
     "path": "brainrot_collection/cards/rare/0876_Pugilino_Pizzarello_Classic_Rare_pil_top_view.png",
     "rarity_dir": "rare",
-    "art_label": "pil_top_view"
+    "art_label": "pil_top_view",
+    "seed": 931986343
   },
   {
     "card_number": 877,
@@ -14906,7 +14918,8 @@
     "file": "0877_Pugilino_Pizzarello_Classic_Ultra_pil_zoom.png",
     "path": "brainrot_collection/cards/ultra_rare/0877_Pugilino_Pizzarello_Classic_Ultra_pil_zoom.png",
     "rarity_dir": "ultra_rare",
-    "art_label": "pil_zoom"
+    "art_label": "pil_zoom",
+    "seed": 1621631051
   },
   {
     "card_number": 878,
@@ -14923,7 +14936,8 @@
     "file": "0878_Pugilino_Pizzarello_Legendary_pil_warm.png",
     "path": "brainrot_collection/cards/mythical/0878_Pugilino_Pizzarello_Legendary_pil_warm.png",
     "rarity_dir": "mythical",
-    "art_label": "pil_warm"
+    "art_label": "pil_warm",
+    "seed": 3377197297
   },
   {
     "card_number": 879,
@@ -14940,7 +14954,8 @@
     "file": "0879_Pugilino_Pizzarello_Godly_pil_cool.png",
     "path": "brainrot_collection/cards/godly/0879_Pugilino_Pizzarello_Godly_pil_cool.png",
     "rarity_dir": "godly",
-    "art_label": "pil_cool"
+    "art_label": "pil_cool",
+    "seed": 489969207
   },
   {
     "card_number": 880,
@@ -14957,7 +14972,8 @@
     "file": "0880_Pugilino_Pizzarello_Cosmic_v1_base.png",
     "path": "brainrot_collection/cards/secret_rare/0880_Pugilino_Pizzarello_Cosmic_v1_base.png",
     "rarity_dir": "secret_rare",
-    "art_label": "v1_base"
+    "art_label": "v1_base",
+    "seed": 2001416193
   },
   {
     "card_number": 881,
@@ -14974,7 +14990,8 @@
     "file": "0881_Pugilino_Pizzarello_Cosmic_Hyper_pil_top_view.png",
     "path": "brainrot_collection/cards/hyper_rare/0881_Pugilino_Pizzarello_Cosmic_Hyper_pil_top_view.png",
     "rarity_dir": "hyper_rare",
-    "art_label": "pil_top_view"
+    "art_label": "pil_top_view",
+    "seed": 274388894
   },
   {
     "card_number": 882,
@@ -14991,7 +15008,8 @@
     "file": "0882_Pugilino_Pizzarello_Mythical_pil_zoom.png",
     "path": "brainrot_collection/cards/mythical/0882_Pugilino_Pizzarello_Mythical_pil_zoom.png",
     "rarity_dir": "mythical",
-    "art_label": "pil_zoom"
+    "art_label": "pil_zoom",
+    "seed": 3148736699
   },
   {
     "card_number": 883,
@@ -15008,7 +15026,8 @@
     "file": "0883_Pugilino_Pizzarello_Secret_Godly_pil_warm.png",
     "path": "brainrot_collection/cards/secret_godly/0883_Pugilino_Pizzarello_Secret_Godly_pil_warm.png",
     "rarity_dir": "secret_godly",
-    "art_label": "pil_warm"
+    "art_label": "pil_warm",
+    "seed": 1215361468
   },
   {
     "card_number": 884,
@@ -15025,7 +15044,8 @@
     "file": "0884_Pugilino_Pizzarello_Evolution_pil_cool.png",
     "path": "brainrot_collection/cards/double_rare/0884_Pugilino_Pizzarello_Evolution_pil_cool.png",
     "rarity_dir": "double_rare",
-    "art_label": "pil_cool"
+    "art_label": "pil_cool",
+    "seed": 4005599377
   },
   {
     "card_number": 885,
@@ -15042,7 +15062,8 @@
     "file": "0885_Pugilino_Pizzarello_Evolution_Rare_v1_base.png",
     "path": "brainrot_collection/cards/rare/0885_Pugilino_Pizzarello_Evolution_Rare_v1_base.png",
     "rarity_dir": "rare",
-    "art_label": "v1_base"
+    "art_label": "v1_base",
+    "seed": 127072759
   },
   {
     "card_number": 886,
@@ -15059,7 +15080,8 @@
     "file": "0886_Pugilino_Pizzarello_Fusion_pil_top_view.png",
     "path": "brainrot_collection/cards/ultra_rare/0886_Pugilino_Pizzarello_Fusion_pil_top_view.png",
     "rarity_dir": "ultra_rare",
-    "art_label": "pil_top_view"
+    "art_label": "pil_top_view",
+    "seed": 3999158769
   },
   {
     "card_number": 887,
@@ -15076,7 +15098,8 @@
     "file": "0887_Pugilino_Pizzarello_Fusion_Secret_pil_zoom.png",
     "path": "brainrot_collection/cards/secret_rare/0887_Pugilino_Pizzarello_Fusion_Secret_pil_zoom.png",
     "rarity_dir": "secret_rare",
-    "art_label": "pil_zoom"
+    "art_label": "pil_zoom",
+    "seed": 1598303887
   },
   {
     "card_number": 888,
@@ -15093,7 +15116,8 @@
     "file": "0888_Pugilino_Pizzarello_Secret_pil_warm.png",
     "path": "brainrot_collection/cards/secret_rare/0888_Pugilino_Pizzarello_Secret_pil_warm.png",
     "rarity_dir": "secret_rare",
-    "art_label": "pil_warm"
+    "art_label": "pil_warm",
+    "seed": 2890699326
   },
   {
     "card_number": 889,
@@ -15110,7 +15134,8 @@
     "file": "0889_Pugilino_Pizzarello_Secret_Godly_pil_cool.png",
     "path": "brainrot_collection/cards/secret_godly/0889_Pugilino_Pizzarello_Secret_Godly_pil_cool.png",
     "rarity_dir": "secret_godly",
-    "art_label": "pil_cool"
+    "art_label": "pil_cool",
+    "seed": 3279321905
   },
   {
     "card_number": 890,
@@ -15127,7 +15152,8 @@
     "file": "0890_Pugilino_Pizzarello_Godly_Standard_v1_base.png",
     "path": "brainrot_collection/cards/godly/0890_Pugilino_Pizzarello_Godly_Standard_v1_base.png",
     "rarity_dir": "godly",
-    "art_label": "v1_base"
+    "art_label": "v1_base",
+    "seed": 3675555180
   },
   {
     "card_number": 891,
@@ -15144,7 +15170,8 @@
     "file": "0891_Pugilino_Pizzarello_Godly_Secret_pil_top_view.png",
     "path": "brainrot_collection/cards/secret_godly/0891_Pugilino_Pizzarello_Godly_Secret_pil_top_view.png",
     "rarity_dir": "secret_godly",
-    "art_label": "pil_top_view"
+    "art_label": "pil_top_view",
+    "seed": 3341997553
   },
   {
     "card_number": 892,

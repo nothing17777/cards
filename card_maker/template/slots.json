@@ -1,0 +1,461 @@
+[
+ {
+  "slot": 1,
+  "rarity": "Common",
+  "variant": "Standard",
+  "set": "Brainrot Origins",
+  "set_code": "BRN",
+  "art_label": "v1_base",
+  "rarity_dir": "common",
+  "layout": "window",
+  "art_style": "flat",
+  "pose": {
+   "arms": "standing relaxed and waving hello with a big friendly grin",
+   "legs": "strolling along with a big friendly grin",
+   "animal": "standing relaxed with its head tilted and a big friendly grin",
+   "flyer": "gliding calmly, seen from the side, with a friendly grin"
+  }
+ },
+ {
+  "slot": 2,
+  "rarity": "Uncommon",
+  "variant": "Standard",
+  "set": "Brainrot Origins",
+  "set_code": "BRN",
+  "art_label": "pil_top_view",
+  "rarity_dir": "uncommon",
+  "layout": "window",
+  "art_style": "watercolour",
+  "pose": {
+   "arms": "leaning back with a cocky smirk, weight on one leg",
+   "legs": "leaning back with a cocky smirk, weight on one leg",
+   "animal": "strutting proudly, chest out, one leg lifted high",
+   "flyer": "banking gently to the left, relaxed and smiling"
+  }
+ },
+ {
+  "slot": 3,
+  "rarity": "Rare",
+  "variant": "Standard",
+  "set": "Brainrot Origins",
+  "set_code": "BRN",
+  "art_label": "pil_zoom",
+  "rarity_dir": "rare",
+  "layout": "window",
+  "art_style": "manga",
+  "pose": {
+   "arms": "in a boxing guard, fists up, ready to fight",
+   "legs": "in a low battle crouch, knees bent, glaring forward",
+   "animal": "crouched low and growling, ready to pounce",
+   "flyer": "nose raised, mouth open, ready to attack"
+  }
+ },
+ {
+  "slot": 4,
+  "rarity": "Double Rare",
+  "variant": "Holographic",
+  "set": "Brainrot Origins",
+  "set_code": "BRN",
+  "art_label": "pil_warm",
+  "rarity_dir": "double_rare",
+  "layout": "full card",
+  "art_style": "render",
+  "pose": {
+   "arms": "throwing a powerful straight punch toward the viewer, seen from a low angle",
+   "legs": "leaping straight at the viewer, one foot kicking forward and looking huge, seen from a low angle",
+   "animal": "leaping straight toward the viewer, front end huge, mouth open, seen from a low angle",
+   "flyer": "flying straight at the viewer, front end huge, mouth wide open, seen from below"
+  }
+ },
+ {
+  "slot": 5,
+  "rarity": "Ultra Rare",
+  "variant": "Full Art",
+  "set": "Brainrot Origins",
+  "set_code": "BRN",
+  "art_label": "pil_cool",
+  "rarity_dir": "ultra_rare",
+  "layout": "full card",
+  "art_style": "comic",
+  "pose": {
+   "arms": "leaping through the air with a flying kick, body stretched out sideways",
+   "legs": "stretched out in a flying side kick, whole body almost horizontal",
+   "animal": "rearing up on its back legs and striking out",
+   "flyer": "in a steep attack dive, pointing down to the lower left"
+  }
+ },
+ {
+  "slot": 6,
+  "rarity": "Ultra Rare",
+  "variant": "Prismatic",
+  "set": "Brainrot Origins",
+  "set_code": "BRN",
+  "art_label": "v1_base",
+  "rarity_dir": "ultra_rare",
+  "layout": "full card",
+  "art_style": "render",
+  "pose": {
+   "arms": "landing a superhero landing, one knee and one fist on the ground, looking up fiercely",
+   "legs": "crashing down in a heroic landing, one knee on the ground, looking up fiercely",
+   "animal": "skidding sideways to a stop, leaning hard, legs braced",
+   "flyer": "pulling up sharply, pointing up, belly showing"
+  }
+ },
+ {
+  "slot": 7,
+  "rarity": "Secret Rare",
+  "variant": "Gold Foil",
+  "set": "Brainrot Origins",
+  "set_code": "BRN",
+  "art_label": "pil_top_view",
+  "rarity_dir": "secret_rare",
+  "layout": "full card",
+  "art_style": "neon",
+  "pose": {
+   "arms": "kicking one leg up high to the side, fists held at the chest",
+   "legs": "swinging one leg up high in a kick, balanced on the other leg",
+   "animal": "kicking out backward with its back legs, looking back",
+   "flyer": "rolling on its side in a tight turn, seen from above"
+  }
+ },
+ {
+  "slot": 8,
+  "rarity": "Illustration Rare",
+  "variant": "Illustration",
+  "set": "Brainrot Origins",
+  "set_code": "BRN",
+  "art_label": "pil_zoom",
+  "rarity_dir": "illustration_rare",
+  "layout": "full card",
+  "art_style": "oil",
+  "pose": {
+   "arms": "sprinting toward the viewer in three-quarter view, one knee up, determined grin",
+   "legs": "sprinting toward the viewer in three-quarter view, one knee up, determined grin",
+   "animal": "galloping at full speed, body stretched out, seen from the side",
+   "flyer": "speeding low and level, seen from the side, leaning into the wind"
+  }
+ },
+ {
+  "slot": 9,
+  "rarity": "Special Illustration Rare",
+  "variant": "Special Illustration",
+  "set": "Brainrot Origins",
+  "set_code": "BRN",
+  "art_label": "pil_warm",
+  "rarity_dir": "special_illustration",
+  "layout": "full card",
+  "art_style": "woodblock",
+  "pose": {
+   "arms": "in a wide martial arts stance seen from the side, one arm forward and one drawn back",
+   "legs": "in a wide surfing stance seen from the side, knees deeply bent",
+   "animal": "pouncing downward from above, body arched",
+   "flyer": "swooping from the upper right to the lower left, jaws snapping"
+  }
+ },
+ {
+  "slot": 10,
+  "rarity": "Hyper Rare",
+  "variant": "Hyper",
+  "set": "Brainrot Origins",
+  "set_code": "BRN",
+  "art_label": "pil_cool",
+  "rarity_dir": "hyper_rare",
+  "layout": "full card",
+  "art_style": "engraving",
+  "pose": {
+   "arms": "flexing both arms like a champion bodybuilder, chest out, roaring proudly",
+   "legs": "standing like a champion, chest out, one foot up on an invisible step, roaring proudly",
+   "animal": "standing tall and heroic in profile, head raised, roaring at the sky",
+   "flyer": "rearing up vertically, seen from the front, spread wide and roaring"
+  }
+ },
+ {
+  "slot": 11,
+  "rarity": "Common",
+  "variant": "Classic Standard",
+  "set": "Classic Brainrot",
+  "set_code": "CLS",
+  "art_label": "v1_base",
+  "rarity_dir": "common",
+  "layout": "window",
+  "art_style": "crayon",
+  "pose": {
+   "arms": "sitting on the ground laughing, legs stretched out in front",
+   "legs": "sitting on the ground laughing, both legs stretched out in front",
+   "animal": "sitting down on its backside laughing, belly showing",
+   "flyer": "resting on the ground, looking sleepy and content"
+  }
+ },
+ {
+  "slot": 12,
+  "rarity": "Rare",
+  "variant": "Classic Rare",
+  "set": "Classic Brainrot",
+  "set_code": "CLS",
+  "art_label": "pil_top_view",
+  "rarity_dir": "rare",
+  "layout": "window",
+  "art_style": "oil",
+  "pose": {
+   "arms": "winding up a huge uppercut, crouched low and twisting",
+   "legs": "skidding sideways to a stop, legs braced, body leaning far back",
+   "animal": "ramming forward headfirst, head lowered, charging",
+   "flyer": "lunging forward with a snapping bite, body twisted"
+  }
+ },
+ {
+  "slot": 13,
+  "rarity": "Ultra Rare",
+  "variant": "Classic Ultra",
+  "set": "Classic Brainrot",
+  "set_code": "CLS",
+  "art_label": "pil_zoom",
+  "rarity_dir": "ultra_rare",
+  "layout": "full card",
+  "art_style": "comic",
+  "pose": {
+   "arms": "charging straight at the viewer, mouth wide open in a battle cry, foreshortened",
+   "legs": "charging head-on at the viewer, mouth wide open in a battle cry, foreshortened",
+   "animal": "charging straight at the viewer with a furious battle face, foreshortened",
+   "flyer": "charging head-on with a furious battle face, foreshortened"
+  }
+ },
+ {
+  "slot": 14,
+  "rarity": "Mythical Rare",
+  "variant": "Legendary",
+  "set": "Legendary Brainrot",
+  "set_code": "LGN",
+  "art_label": "pil_warm",
+  "rarity_dir": "mythical",
+  "layout": "full card",
+  "art_style": "glass",
+  "pose": {
+   "arms": "floating cross-legged in calm meditation, eyes closed",
+   "legs": "sitting cross-legged in calm meditation, eyes closed",
+   "animal": "floating peacefully in the air, curled up, eyes closed",
+   "flyer": "hovering peacefully with eyes closed, seen from the front"
+  }
+ },
+ {
+  "slot": 15,
+  "rarity": "Godly Rare",
+  "variant": "Godly",
+  "set": "Legendary Brainrot",
+  "set_code": "LGN",
+  "art_label": "pil_cool",
+  "rarity_dir": "godly",
+  "layout": "full card",
+  "art_style": "oil",
+  "pose": {
+   "arms": "arms spread wide, rising upward heroically, head tilted back",
+   "legs": "rising upward heroically, head thrown back, both legs hanging down",
+   "animal": "rising upward heroically, head thrown back, legs hanging down",
+   "flyer": "climbing straight up into the sky, head thrown back"
+  }
+ },
+ {
+  "slot": 16,
+  "rarity": "Secret Rare",
+  "variant": "Cosmic",
+  "set": "Cosmic Brainrot",
+  "set_code": "CSM",
+  "art_label": "v1_base",
+  "rarity_dir": "secret_rare",
+  "layout": "full card",
+  "art_style": "neon",
+  "pose": {
+   "arms": "dodging backward in a deep matrix-style lean, almost horizontal",
+   "legs": "dodging backward in a deep lean, almost horizontal",
+   "animal": "rolling sideways to dodge, body tilted and off the ground",
+   "flyer": "dodging hard to the right, tilted almost upside down"
+  }
+ },
+ {
+  "slot": 17,
+  "rarity": "Hyper Rare",
+  "variant": "Cosmic Hyper",
+  "set": "Cosmic Brainrot",
+  "set_code": "CSM",
+  "art_label": "pil_top_view",
+  "rarity_dir": "hyper_rare",
+  "layout": "full card",
+  "art_style": "engraving",
+  "pose": {
+   "arms": "arms crossed, standing tall and looking down with total confidence",
+   "legs": "standing tall seen from far below, looking down with total confidence",
+   "animal": "standing tall seen from below, looking down with total confidence",
+   "flyer": "seen from far below, looming overhead with total confidence"
+  }
+ },
+ {
+  "slot": 18,
+  "rarity": "Mythical Rare",
+  "variant": "Mythical",
+  "set": "Mythical Brainrot",
+  "set_code": "MTH",
+  "art_label": "pil_zoom",
+  "rarity_dir": "mythical",
+  "layout": "full card",
+  "art_style": "glass",
+  "pose": {
+   "arms": "diving downward headfirst with one fist forward like a superhero",
+   "legs": "diving downward headfirst, both legs trailing behind",
+   "animal": "diving downward headfirst, legs trailing behind",
+   "flyer": "corkscrewing downward, body twisted"
+  }
+ },
+ {
+  "slot": 19,
+  "rarity": "Secret Godly",
+  "variant": "Secret Godly",
+  "set": "Mythical Brainrot",
+  "set_code": "MTH",
+  "art_label": "pil_warm",
+  "rarity_dir": "secret_godly",
+  "layout": "full card",
+  "art_style": "render",
+  "pose": {
+   "arms": "powering up, legs planted wide, fists clenched at the sides, screaming with energy",
+   "legs": "powering up, legs planted wide, screaming with energy",
+   "animal": "powering up, legs planted wide, screaming with energy",
+   "flyer": "braced in the air screaming with energy, spread as wide as possible"
+  }
+ },
+ {
+  "slot": 20,
+  "rarity": "Double Rare",
+  "variant": "Evolution",
+  "set": "Evolution",
+  "set_code": "EVL",
+  "art_label": "pil_cool",
+  "rarity_dir": "double_rare",
+  "layout": "full card",
+  "art_style": "comic",
+  "pose": {
+   "arms": "jumping up in victory, one fist punched high into the sky",
+   "legs": "jumping up in victory, both knees tucked high, joyful",
+   "animal": "jumping up high with joy, all legs off the ground",
+   "flyer": "doing a joyful loop, upside down and laughing"
+  }
+ },
+ {
+  "slot": 21,
+  "rarity": "Rare",
+  "variant": "Evolution Rare",
+  "set": "Evolution",
+  "set_code": "EVL",
+  "art_label": "v1_base",
+  "rarity_dir": "rare",
+  "layout": "window",
+  "art_style": "manga",
+  "pose": {
+   "arms": "sneaking on tiptoe with a mischievous sideways grin",
+   "legs": "sneaking on tiptoe with a mischievous sideways grin",
+   "animal": "sneaking low to the ground with a mischievous sideways look",
+   "flyer": "peeking around sideways with a mischievous grin"
+  }
+ },
+ {
+  "slot": 22,
+  "rarity": "Ultra Rare",
+  "variant": "Fusion",
+  "set": "Fusion",
+  "set_code": "FUS",
+  "art_label": "pil_top_view",
+  "rarity_dir": "ultra_rare",
+  "layout": "full card",
+  "art_style": "comic",
+  "pose": {
+   "arms": "slamming both fists down onto the ground from above",
+   "legs": "stomping one foot down hard on the ground, furious",
+   "animal": "stomping down hard with its front legs",
+   "flyer": "slamming down belly first from above"
+  }
+ },
+ {
+  "slot": 23,
+  "rarity": "Secret Rare",
+  "variant": "Fusion Secret",
+  "set": "Fusion",
+  "set_code": "FUS",
+  "art_label": "pil_zoom",
+  "rarity_dir": "secret_rare",
+  "layout": "full card",
+  "art_style": "neon",
+  "pose": {
+   "arms": "breakdancing, balanced upside down on one arm, legs in the air",
+   "legs": "tumbling upside down in the air, legs up, laughing",
+   "animal": "tumbling upside down on its back, legs in the air, laughing",
+   "flyer": "tumbling upside down, surprised but grinning"
+  }
+ },
+ {
+  "slot": 24,
+  "rarity": "Secret Rare",
+  "variant": "Secret",
+  "set": "Secret Brainrot",
+  "set_code": "SCR",
+  "art_label": "pil_warm",
+  "rarity_dir": "secret_rare",
+  "layout": "full card",
+  "art_style": "neon",
+  "pose": {
+   "arms": "seen from behind, looking back over the shoulder with a menacing glare",
+   "legs": "seen from behind, looking back over its shoulder with a menacing glare",
+   "animal": "seen from behind, looking back over its shoulder with a menacing glare",
+   "flyer": "seen from behind flying away, looking back with a menacing glare"
+  }
+ },
+ {
+  "slot": 25,
+  "rarity": "Secret Godly",
+  "variant": "Secret Godly",
+  "set": "Secret Brainrot",
+  "set_code": "SCR",
+  "art_label": "pil_cool",
+  "rarity_dir": "secret_godly",
+  "layout": "full card",
+  "art_style": "render",
+  "pose": {
+   "arms": "hands together in front, charging an energy blast, knees bent, intense stare",
+   "legs": "bracing with legs wide and mouth open, about to fire an energy blast",
+   "animal": "bracing low with its mouth wide open, about to fire an energy blast",
+   "flyer": "mouth wide open facing the viewer, about to fire an energy blast"
+  }
+ },
+ {
+  "slot": 26,
+  "rarity": "Godly Rare",
+  "variant": "Godly Standard",
+  "set": "Godly",
+  "set_code": "GOD",
+  "art_label": "v1_base",
+  "rarity_dir": "godly",
+  "layout": "full card",
+  "art_style": "render",
+  "pose": {
+   "arms": "standing in a royal hero pose, one hand on the hip and the other raised to the sky",
+   "legs": "in a majestic heroic pose, chin raised, one knee lifted",
+   "animal": "posing like a champion with one front leg raised, chin up",
+   "flyer": "in a majestic heroic three-quarter view, head held high"
+  }
+ },
+ {
+  "slot": 27,
+  "rarity": "Secret Godly",
+  "variant": "Godly Secret",
+  "set": "Godly",
+  "set_code": "GOD",
+  "art_label": "pil_top_view",
+  "rarity_dir": "secret_godly",
+  "layout": "full card",
+  "art_style": "render",
+  "pose": {
+   "arms": "mid-air spinning attack, whole body twisted, limbs flung outward, furious face",
+   "legs": "mid-air spinning attack, whole body twisted, one leg flung outward, furious face",
+   "animal": "mid-air spinning attack, whole body twisted, furious face",
+   "flyer": "spinning attack in mid-air, whole body twisted, furious face"
+  }
+ }
+]
