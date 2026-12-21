@@ -16,3 +16,7 @@ Needs Python 3 with Pillow (`pip install pillow`). Edit `generate_cards.py` and 
 **Keep the file names the same** so the game can match each image to its card. Save new cards as `.webp` to commit them.
 
 Character art came from brainrotcharacters.net and its rights are unverified. Original replacements are best.
+
+## Continuing the card art
+
+`chatgpt/PROMPT.md` is a ready-to-paste prompt for the 30 characters that still need new poses. It goes with `chatgpt/card_list.json` (text, pose and art style of each card) and `chatgpt/style_examples/` (10 finished cards to match).
