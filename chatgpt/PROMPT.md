@@ -21,7 +21,9 @@ The examples are Tralalero Tralala, a finished character. Copy their design, lay
 Study the character's artwork, then draw one clean reference: full body, neutral pose, plain light grey background. Write down what must never change: head shape, colours, clothes, number of arms and legs, what it holds.
 
 - Remove real brand logos and lettering (shoe logos, restaurant logos, doll and car names). Use plain surfaces.
-- No guns, cigars or alcohol. No blood.
+- Follow Roblox's rules on illegal and regulated content. Never show, hint at or name in the picture: alcohol, drugs, tobacco, cigars, vapes or smoke from the mouth; guns, bombs, grenades, missiles or ammunition; gambling. No blood or gore.
+- Swap any such item in the source artwork for something harmless (a rifle becomes a baguette, a bottle becomes a milkshake), even if the original character is known for it.
+- Energy attacks are magic: coloured light, water, stars or food. No realistic explosions.
 - Characters without arms stay without arms. Characters with four legs keep four legs. Pairs always appear together.
 
 Show me the reference and wait for my OK.
@@ -81,6 +83,7 @@ Type colours (RGB) are in `card_list.json` under `type_colors`, and set colours 
 
 ## Step 4: check, then hand over
 
+0. Look at every card once only for banned items: alcohol, drugs, tobacco, guns, bombs, gambling, blood, real brand logos. Redo any card that has one.
 1. Put the 27 cards on one sheet, 9 across. If any two share a pose or look like the same artist by accident, redo one.
 2. Compare every word and number with `card_list.json`.
 3. Save each card as lossy WebP, quality about 90, at the exact `path` in `card_list.json`. The game matches cards by file name, so do not rename anything.
