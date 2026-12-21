@@ -1151,38 +1151,38 @@
       }
     ]
   },
-  "tor_mai_ke_chodo": {
-    "name": "Tor Mai Ke Chodo",
-    "dir": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo",
+  "pugilino_pizzarello": {
+    "name": "Pugilino Pizzarello",
+    "dir": "brainrot_collection/downloaded_artwork/pugilino_pizzarello",
     "arts": [
       {
         "label": "v1_base",
-        "path": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/tor_mai_ke_chodo.webp",
+        "path": "brainrot_collection/downloaded_artwork/pugilino_pizzarello/pugilino_pizzarello.webp",
         "source": "https://brainrotcharacters.net/wp-content/uploads/tor-mai-ke-chodo-main-768x768.webp",
         "type": "download"
       },
       {
         "label": "pil_top_view",
-        "path": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/pil_top_view.png",
-        "source": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/tor_mai_ke_chodo.webp",
+        "path": "brainrot_collection/downloaded_artwork/pugilino_pizzarello/pil_top_view.png",
+        "source": "brainrot_collection/downloaded_artwork/pugilino_pizzarello/pugilino_pizzarello.webp",
         "type": "pil_variant"
       },
       {
         "label": "pil_zoom",
-        "path": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/pil_zoom.png",
-        "source": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/tor_mai_ke_chodo.webp",
+        "path": "brainrot_collection/downloaded_artwork/pugilino_pizzarello/pil_zoom.png",
+        "source": "brainrot_collection/downloaded_artwork/pugilino_pizzarello/pugilino_pizzarello.webp",
         "type": "pil_variant"
       },
       {
         "label": "pil_warm",
-        "path": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/pil_warm.png",
-        "source": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/tor_mai_ke_chodo.webp",
+        "path": "brainrot_collection/downloaded_artwork/pugilino_pizzarello/pil_warm.png",
+        "source": "brainrot_collection/downloaded_artwork/pugilino_pizzarello/pugilino_pizzarello.webp",
         "type": "pil_variant"
       },
       {
         "label": "pil_cool",
-        "path": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/pil_cool.png",
-        "source": "brainrot_collection/downloaded_artwork/tor_mai_ke_chodo/tor_mai_ke_chodo.webp",
+        "path": "brainrot_collection/downloaded_artwork/pugilino_pizzarello/pil_cool.png",
+        "source": "brainrot_collection/downloaded_artwork/pugilino_pizzarello/pugilino_pizzarello.webp",
         "type": "pil_variant"
       }
     ]

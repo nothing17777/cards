@@ -99,7 +99,7 @@ Work in this order: reference, then cards 1, 9, 19 and 27 as a test. Show me tho
 |---|---|
 | `chipotle_burritino` | Muscular burrito, two green guacamole eyes, big red mouth, small bowl hat with a chili flame |
 | `mcdonalds_hamburguerini` | Burger with muscular crossed arms, ketchup smile, big red clown shoes, ice cream cone. Remove the yellow arches |
-| `tor_mai_ke_chodo` | Middle-aged boxer with a moustache, red and green knitted vest, pizza-print shorts, small wings on his boots |
+| `pugilino_pizzarello` | Middle-aged boxer with a moustache, red and green knitted vest, pizza-print shorts, small wings on his boots |
 | `barbie_bambola_cabriolettina` | Pink convertible with a blonde doll head and four legs in pink heels. Remove all lettering |
 | `snake_serpentini_bananini` | Long snake made of bananas, green eyes, green tail tip. No arms or legs |
 | `sneaknoggin` | Creature built from old sneakers and laces, two shoe heads, tongue out. Plain shoes, no logos |
