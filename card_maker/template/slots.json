@@ -418,10 +418,10 @@
   "layout": "full card",
   "art_style": "render",
   "pose": {
-   "arms": "hands together in front, charging an energy blast, knees bent, intense stare",
-   "legs": "bracing with legs wide and mouth open, about to fire an energy blast",
-   "animal": "bracing low with its mouth wide open, about to fire an energy blast",
-   "flyer": "mouth wide open facing the viewer, about to fire an energy blast"
+   "arms": "both open palms cupped around a round glowing blue magic orb, knees bent, intense stare",
+   "legs": "bracing with legs wide, a round glowing blue magic orb floating in front of it, intense stare",
+   "animal": "bracing low on all fours, a round glowing blue magic orb floating in front of its face",
+   "flyer": "facing the viewer, a round glowing blue magic orb floating in front of it"
   }
  },
  {

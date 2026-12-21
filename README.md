@@ -19,4 +19,6 @@ Character art came from brainrotcharacters.net and its rights are unverified. Or
 
 ## Continuing the card art
 
+`chatgpt/QUICK_PROMPT.md` is a short version that uses the 27 shark cards in `chatgpt/template/` as the pattern for any character.
+
 `chatgpt/PROMPT.md` is a ready-to-paste prompt for the 30 characters that still need new poses. It goes with `chatgpt/card_list.json` (text, pose and art style of each card) and `chatgpt/style_examples/` (10 finished cards to match).

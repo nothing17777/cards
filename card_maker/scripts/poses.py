@@ -34,7 +34,7 @@ STAND = [
     "slamming both fists down onto the ground from above",
     "breakdancing, balanced upside down on one arm, legs in the air",
     "seen from behind, looking back over the shoulder with a menacing glare",
-    "hands together in front, charging an energy blast, knees bent, intense stare",
+    "both open palms cupped around a round glowing blue magic orb, knees bent, intense stare",
     "standing in a royal hero pose, one hand on the hip and the other raised to the sky",
     "mid-air spinning attack, whole body twisted, limbs flung outward, furious face",
 ]
@@ -63,7 +63,7 @@ WALK = [
     "stomping down hard with its front legs",
     "tumbling upside down on its back, legs in the air, laughing",
     "seen from behind, looking back over its shoulder with a menacing glare",
-    "bracing low with its mouth wide open, about to fire an energy blast",
+    "bracing low on all fours, a round glowing blue magic orb floating in front of its face",
     "posing like a champion with one front leg raised, chin up",
     "mid-air spinning attack, whole body twisted, furious face",
 ]
@@ -92,7 +92,7 @@ FLY = [
     "slamming down belly first from above",
     "tumbling upside down, surprised but grinning",
     "seen from behind flying away, looking back with a menacing glare",
-    "mouth wide open facing the viewer, about to fire an energy blast",
+    "facing the viewer, a round glowing blue magic orb floating in front of it",
     "in a majestic heroic three-quarter view, head held high",
     "spinning attack in mid-air, whole body twisted, furious face",
 ]
@@ -121,7 +121,7 @@ TWO = [                                             # two legs, no arms
     "stomping one foot down hard on the ground, furious",
     "tumbling upside down in the air, legs up, laughing",
     "seen from behind, looking back over its shoulder with a menacing glare",
-    "bracing with legs wide and mouth open, about to fire an energy blast",
+    "bracing with legs wide, a round glowing blue magic orb floating in front of it, intense stare",
     "in a majestic heroic pose, chin raised, one knee lifted",
     "mid-air spinning attack, whole body twisted, one leg flung outward, furious face",
 ]

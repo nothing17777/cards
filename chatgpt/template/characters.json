@@ -1,0 +1,307 @@
+{
+ "tralalero_tralala": {
+  "name": "Tralalero Tralala",
+  "body": "arms",
+  "look": "a blue shark with a pointed snout, cream belly, two legs, tail, and plain blue sneakers without any logo"
+ },
+ "cappuccino_assassino": {
+  "name": "Cappuccino Assassino",
+  "body": "arms",
+  "look": "a ninja paper coffee cup with a black lid, black headband with a blank metal plate, angry eyes, two thin black arms, a katana, two short legs in sandals"
+ },
+ "bombardiro_crocodilo": {
+  "name": "Bombardiro Crocodilo",
+  "body": "flyer",
+  "look": "a crocodile whose body is a friendly grey propeller plane, crocodile head at the front, two smooth clean wings with nothing hanging under them, one propeller on each wing, plain grey tail fin with no marking, grey crocodile skin, two short crocodile legs"
+ },
+ "chimpanzini_bananini": {
+  "name": "Chimpanzini Bananini",
+  "body": "arms",
+  "look": "a green-furred chimpanzee whose torso is a half-peeled banana like a costume, the banana upright and in line with the neck, two arms, two legs"
+ },
+ "tung_tung_tung_sahur": {
+  "name": "Tung Tung Tung Sahur",
+  "body": "arms",
+  "look": "a wooden log creature with a carved face, two thin wooden arms, two thin wooden legs, one wooden baseball bat"
+ },
+ "bananita_dolfinita": {
+  "name": "Bananita Dolfinita",
+  "body": "flyer",
+  "look": "a grey dolphin emerging from a peeled banana that is its whole lower body, no legs, no arms"
+ },
+ "frigo_camelo": {
+  "name": "Frigo Camelo",
+  "body": "legs",
+  "look": "a camel head and neck on a white refrigerator body, two legs in brown leather boots, no arms"
+ },
+ "bobrito_bandito": {
+  "name": "Bobrito Bandito",
+  "body": "arms",
+  "look": "a beaver gangster in a brown hat and long brown coat with a black tie, empty hands, no weapon, no cigar"
+ },
+ "la_vaca_saturno_saturnita": {
+  "name": "La Vaca Saturno Saturnita",
+  "body": "legs",
+  "look": "a brown and white cow head on a purple ringed planet body, two bare human feet with silver ankle rings, no arms"
+ },
+ "brr_brr_patapim": {
+  "name": "Brr Brr Patapim",
+  "body": "legs",
+  "look": "a long-nosed monkey face on a mossy tree-root body with a leafy bush for hair, two big root legs with bare feet, no arms"
+ },
+ "ta_ta_ta_sahur": {
+  "name": "Ta Ta Ta Sahur",
+  "body": "arms",
+  "look": "a brown metal coffee pot creature with big blue eyes, a spout, one handle arm with a pink hand, two pink legs with bare feet"
+ },
+ "elefantini_strawberryni": {
+  "name": "Elefantini Strawberryni",
+  "body": "animal",
+  "look": "an elephant made of strawberry, red skin with seeds, green strawberry leaves on its head, four legs, one trunk"
+ },
+ "orcalero_orcala": {
+  "name": "Orcalero Orcala",
+  "body": "arms",
+  "look": "a muscular orca bodybuilder, black and white, two arms, two legs, plain white sneakers"
+ },
+ "trippi_troppi": {
+  "name": "Trippi Troppi",
+  "body": "animal",
+  "look": "an orange tabby cat front with a pink shrimp body, two claws, small shrimp legs, fan tail"
+ },
+ "los_tralaleritos": {
+  "name": "Los Tralaleritos",
+  "body": "legs",
+  "look": "five little blue baby sharks, each with two blue and white canvas shoes and no arms"
+ },
+ "dolpalero_dalfala": {
+  "name": "Dolpalero Dalfala",
+  "body": "legs",
+  "look": "a grey dolphin with two flippers, two legs and plain red sneakers"
+ },
+ "bombombini_gusini": {
+  "name": "Bombombini Gusini",
+  "body": "flyer",
+  "look": "a white goose pilot in a plain brown leather flying vest with nothing attached, two big white wings, orange beak and webbed feet"
+ },
+ "nuclearo_dinossauro": {
+  "name": "Nuclearo Dinossauro",
+  "body": "flyer",
+  "look": "a tyrannosaurus whose body is a smooth dark grey jet plane, dinosaur head with fierce amber eyes at the front, two wings with one round jet engine each, clean hull, no legs"
+ },
+ "ballerina_cappuccina": {
+  "name": "Ballerina Cappuccina",
+  "body": "arms",
+  "look": "a ballerina with a decorated cappuccino cup for a head, pink tutu, two slim arms, two legs in pointe shoes"
+ },
+ "taco_bell_campaniro": {
+  "name": "Taco Bell Campaniro",
+  "body": "arms",
+  "look": "a smiling taco head with a sombrero on a golden bell body, two arms, two legs in brown shoes"
+ },
+ "lasagnito_pup": {
+  "name": "Lasagnito Pup",
+  "body": "animal",
+  "look": "a dog made of layered lasagna with melted cheese, tomato sauce and basil, orange eyes, four legs"
+ },
+ "coca_colino_frizzelino": {
+  "name": "Coca-Colino Frizzelino",
+  "body": "arms",
+  "look": "an angry plain red soda can with a white wave stripe, silver muscular arms with brown boxing gloves, two silver legs, no lettering"
+ },
+ "sphinxelino_rockelino": {
+  "name": "Sphinxelino Rockelino",
+  "body": "animal",
+  "look": "a stone sphinx with a striped pharaoh headdress, mossy rock lion body with four legs, two outstretched mechanical stone arms"
+ },
+ "cucumber_hammerino": {
+  "name": "Cucumber Hammerino",
+  "body": "arms",
+  "look": "a furious muscular cucumber in ragged brown shorts, one hammer, two arms, two legs in sandals"
+ },
+ "cheese_rattatino": {
+  "name": "Cheese Rattatino",
+  "body": "arms",
+  "look": "a scruffy grey rat in a knit cap and blue tartan vest, two arms, two legs in brown boots, one long tail"
+ },
+ "carrotino_rabbiti": {
+  "name": "Carrotino Rabbiti",
+  "body": "arms",
+  "look": "a white spotted rabbit with arms and legs made of twisted carrots, one bent ear, two arms, two legs"
+ },
+ "teatrino_sbaglino": {
+  "name": "Teatrino Sbaglino",
+  "body": "arms",
+  "look": "a cracked white floral teapot with a worried face, round glasses, striped scarf, two thin arms holding a spoon and a teacup, two legs in brown boots"
+ },
+ "cukababra": {
+  "name": "Cukababra",
+  "body": "arms",
+  "look": "a rugged boxer in a green, white and red patchwork robe, brown boxing gloves, mechanical knee guards, two arms, two legs"
+ },
+ "homeworkini_skoolini": {
+  "name": "Homeworkini Skoolini",
+  "body": "arms",
+  "look": "a curly-haired schoolboy hero in a blue school blazer, brown patched trousers, green glowing cape, two arms, two legs"
+ },
+ "pizza_pepperonini": {
+  "name": "Pizza Pepperonini",
+  "body": "arms",
+  "look": "a boxer with a round pepperoni pizza for a head, muscular bread-dough body, checkered red shorts, red boxing gloves, two legs in brown boots"
+ },
+ "chipotle_burritino": {
+  "name": "Chipotle Burritino",
+  "body": "arms",
+  "look": "muscular burrito, two green guacamole eyes, big red mouth, small bowl hat with a chili flame"
+ },
+ "mcdonalds_hamburguerini": {
+  "name": "Mcdonalds Hamburguerini",
+  "body": "arms",
+  "look": "burger with muscular crossed arms, ketchup smile, big red clown shoes, ice cream cone. Remove the yellow arches"
+ },
+ "pugilino_pizzarello": {
+  "name": "Pugilino Pizzarello",
+  "body": "arms",
+  "look": "middle-aged boxer with a moustache, red and green knitted vest, pizza-print shorts, small wings on his boots"
+ },
+ "barbie_bambola_cabriolettina": {
+  "name": "Barbie Bambola Cabriolettina",
+  "body": "animal",
+  "look": "pink convertible with a blonde doll head and four legs in pink heels. Remove all lettering"
+ },
+ "snake_serpentini_bananini": {
+  "name": "Snake Serpentini Bananini",
+  "body": "flyer",
+  "look": "long snake made of bananas, green eyes, green tail tip. No arms or legs"
+ },
+ "sneaknoggin": {
+  "name": "Sneaknoggin",
+  "body": "arms",
+  "look": "creature built from old sneakers and laces, two shoe heads, tongue out. Plain shoes, no logos"
+ },
+ "spaghettino_malfunziono": {
+  "name": "Spaghettino Malfunziono",
+  "body": "arms",
+  "look": "spaghetti body, cracked plate face, pasta moustache"
+ },
+ "mozzarello_confusione": {
+  "name": "Mozzarello Confusione",
+  "body": "arms",
+  "look": "giant mozzarella ball with a crooked grin, checkered chef cap, thin arms and legs, fork"
+ },
+ "chick_fil_a_pollonero": {
+  "name": "Chick Fil A Pollonero",
+  "body": "arms",
+  "look": "rooster in a tuxedo and a plain chef hat, holding a chicken burger"
+ },
+ "bird_bros": {
+  "name": "Bird Bros",
+  "body": "arms",
+  "look": "two birds: a turkey in a buckled hat and orange tie on a unicycle, and a turquoise peacock"
+ },
+ "puffin_muffin": {
+  "name": "Puffin Muffin",
+  "body": "arms",
+  "look": "puffin with a blueberry muffin body, holding a tray of cupcakes"
+ },
+ "ball_bros": {
+  "name": "Ball Bros",
+  "body": "arms",
+  "look": "a tennis ball and a football with faces; the football has a skateboard"
+ },
+ "signore_carapace": {
+  "name": "Signore Carapace",
+  "body": "arms",
+  "look": "turtle gentleman, round glasses, navy blazer, red tie, wristwatch"
+ },
+ "burguro_and_fryuro": {
+  "name": "Burguro and Fryuro",
+  "body": "legs",
+  "look": "two grumpy friends: a burger and a red box of fries, both with bare legs and no arms"
+ },
+ "dul_dul_dul": {
+  "name": "Dul Dul Dul",
+  "body": "arms",
+  "look": "grinning monkey schoolboy, white shirt, red tie, dark red trousers, backpack"
+ },
+ "dj_panda": {
+  "name": "DJ Panda",
+  "body": "arms",
+  "look": "panda with purple headphones and a turntable on its chest"
+ },
+ "capitano_moby": {
+  "name": "Capitano Moby",
+  "body": "flyer",
+  "look": "blue whale carrying a pirate ship with black sails"
+ },
+ "lirili_larila": {
+  "name": "Lirili Larila",
+  "body": "legs",
+  "look": "elephant head on a cactus body, two legs in brown sandals, no arms"
+ },
+ "boneca_ambalabu": {
+  "name": "Boneca Ambalabu",
+  "body": "legs",
+  "look": "frog head on a car tyre with two human legs, no arms"
+ },
+ "burbaloni_luliloli": {
+  "name": "Burbaloni Luliloli",
+  "body": "animal",
+  "look": "capybara inside a coconut shell, four legs"
+ },
+ "orangutini_ananasini": {
+  "name": "Orangutini Ananasini",
+  "body": "arms",
+  "look": "orangutan with a pineapple body and a leafy crown"
+ },
+ "girafa_celeste": {
+  "name": "Girafa Celeste",
+  "body": "animal",
+  "look": "giraffe with a watermelon body, four legs in brown boots"
+ },
+ "glorbo_fruttodrillo": {
+  "name": "Glorbo Fruttodrillo",
+  "body": "animal",
+  "look": "crocodile with a round watermelon body, four legs"
+ },
+ "cocofanto_elefanto": {
+  "name": "Cocofanto Elefanto",
+  "body": "animal",
+  "look": "baby elephant in a coconut shell, blue eyes, four legs"
+ },
+ "frulli_frulla": {
+  "name": "Frulli Frulla",
+  "body": "arms",
+  "look": "black and white bird, orange beak, big yellow sunglasses, a cup of coffee nearby"
+ },
+ "zibra_zubra_zibralini": {
+  "name": "Zibra Zubra Zibralini",
+  "body": "animal",
+  "look": "zebra with a watermelon body, four legs"
+ },
+ "tigroligre_frutonni": {
+  "name": "Tigroligre Frutonni",
+  "body": "animal",
+  "look": "tiger with a grapefruit body, four legs"
+ },
+ "blueberrinni_octopussini": {
+  "name": "Blueberrinni Octopussini",
+  "body": "animal",
+  "look": "blueberry octopus, leaf on its head, big shiny eyes"
+ },
+ "rhino_toasterino": {
+  "name": "Rhino Toasterino",
+  "body": "animal",
+  "look": "rhino with a chrome toaster body and toast popping out, two short arms, two legs"
+ },
+ "tracotucotulu_delapeladustuz": {
+  "name": "Tracotucotulu Delapeladustuz",
+  "body": "animal",
+  "look": "camel whose body is a pale blue old car, four camel legs. Plain car, no badges"
+ },
+ "merluzzini_marraquetini": {
+  "name": "Merluzzini Marraquetini",
+  "body": "arms",
+  "look": "a grey fish head on an orange bread-roll body with a red, white and blue sash, two arms holding a long baguette, fish tail"
+ }
+}

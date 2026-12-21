@@ -306,7 +306,7 @@
     "effect": "Heal 30 HP.",
     "flavor": "The chaos is the point.",
     "art_style": "crayon",
-    "pose": "hands together in front, charging an energy blast, knees bent, intense stare",
+    "pose": "both open palms cupped around a round glowing blue magic orb, knees bent, intense stare",
     "path": "brainrot_collection/cards/common/0821_Chipotle_Burritino_Classic_Standard_v1_base.webp"
    },
    {
@@ -802,7 +802,7 @@
     "effect": "Steal 1 energy from opponent.",
     "flavor": "Resistance is futile. The brainrot spreads.",
     "art_style": "engraving",
-    "pose": "hands together in front, charging an energy blast, knees bent, intense stare",
+    "pose": "both open palms cupped around a round glowing blue magic orb, knees bent, intense stare",
     "path": "brainrot_collection/cards/hyper_rare/0847_Mcdonalds_Hamburguerini_Hyper_pil_cool.webp"
    },
    {
@@ -2022,7 +2022,7 @@
     "effect": "Gain +20 DEF until your next turn.",
     "flavor": "Some call it madness. We call it culture.",
     "art_style": "comic",
-    "pose": "bracing low with its mouth wide open, about to fire an energy blast",
+    "pose": "bracing low on all fours, a round glowing blue magic orb floating in front of its face",
     "path": "brainrot_collection/cards/double_rare/0911_Barbie_Bambola_Cabriolettina_Evolution_pil_cool.webp"
    },
    {
@@ -3320,7 +3320,7 @@
     "effect": "Each player draws 2 cards.",
     "flavor": "Resistance is futile. The brainrot spreads.",
     "art_style": "neon",
-    "pose": "hands together in front, charging an energy blast, knees bent, intense stare",
+    "pose": "both open palms cupped around a round glowing blue magic orb, knees bent, intense stare",
     "path": "brainrot_collection/cards/secret_rare/0979_Spaghettino_Malfunziono_Gold_Foil_pil_top_view.webp"
    },
    {
@@ -3816,7 +3816,7 @@
     "effect": "Gain +20 DEF until your next turn.",
     "flavor": "Too powerful to be contained.",
     "art_style": "render",
-    "pose": "hands together in front, charging an energy blast, knees bent, intense stare",
+    "pose": "both open palms cupped around a round glowing blue magic orb, knees bent, intense stare",
     "path": "brainrot_collection/cards/ultra_rare/1005_Mozzarello_Confusione_Prismatic_v1_base.webp"
    },
    {
@@ -4312,7 +4312,7 @@
     "effect": "Opponent skips their next turn.",
     "flavor": "It just works.",
     "art_style": "comic",
-    "pose": "hands together in front, charging an energy blast, knees bent, intense stare",
+    "pose": "both open palms cupped around a round glowing blue magic orb, knees bent, intense stare",
     "path": "brainrot_collection/cards/ultra_rare/1031_Chick_Fil_A_Pollonero_Full_Art_pil_cool.webp"
    },
    {
@@ -4808,7 +4808,7 @@
     "effect": "Summon a random Brainrot ally.",
     "flavor": "Power level: incomprehensible.",
     "art_style": "render",
-    "pose": "hands together in front, charging an energy blast, knees bent, intense stare",
+    "pose": "both open palms cupped around a round glowing blue magic orb, knees bent, intense stare",
     "path": "brainrot_collection/cards/double_rare/1057_Bird_Bros_Holographic_pil_warm.webp"
    },
    {
@@ -5304,7 +5304,7 @@
     "effect": "Heal 30 HP.",
     "flavor": "The chaos is the point.",
     "art_style": "manga",
-    "pose": "hands together in front, charging an energy blast, knees bent, intense stare",
+    "pose": "both open palms cupped around a round glowing blue magic orb, knees bent, intense stare",
     "path": "brainrot_collection/cards/rare/1083_Puffin_Muffin_Standard_pil_zoom.webp"
    },
    {
@@ -5800,7 +5800,7 @@
     "effect": "Deal 20 damage to each benched character.",
     "flavor": "Power level: incomprehensible.",
     "art_style": "watercolour",
-    "pose": "hands together in front, charging an energy blast, knees bent, intense stare",
+    "pose": "both open palms cupped around a round glowing blue magic orb, knees bent, intense stare",
     "path": "brainrot_collection/cards/uncommon/1109_Ball_Bros_Standard_pil_top_view.webp"
    },
    {
@@ -6296,7 +6296,7 @@
     "effect": "Each player draws 2 cards.",
     "flavor": "From the depths of AI, legends emerge.",
     "art_style": "flat",
-    "pose": "hands together in front, charging an energy blast, knees bent, intense stare",
+    "pose": "both open palms cupped around a round glowing blue magic orb, knees bent, intense stare",
     "path": "brainrot_collection/cards/common/1135_Signore_Carapace_Standard_v1_base.webp"
    },
    {
@@ -6925,7 +6925,7 @@
     "effect": "Your HP cannot drop below 10 this turn.",
     "flavor": "From the depths of AI, legends emerge.",
     "art_style": "neon",
-    "pose": "bracing with legs wide and mouth open, about to fire an energy blast",
+    "pose": "bracing with legs wide, a round glowing blue magic orb floating in front of it, intense stare",
     "path": "brainrot_collection/cards/secret_rare/1168_Burguro_and_Fryuro_Gold_Foil_pil_top_view.webp"
    },
    {
@@ -7630,7 +7630,7 @@
     "effect": "Your HP cannot drop below 10 this turn.",
     "flavor": "Born in the internet, raised in the memes.",
     "art_style": "engraving",
-    "pose": "hands together in front, charging an energy blast, knees bent, intense stare",
+    "pose": "both open palms cupped around a round glowing blue magic orb, knees bent, intense stare",
     "path": "brainrot_collection/cards/hyper_rare/1205_Dul_Dul_Dul_Cosmic_Hyper_pil_top_view.webp"
    },
    {
@@ -8126,7 +8126,7 @@
     "effect": "Swap with a benched character.",
     "flavor": "Resistance is futile. The brainrot spreads.",
     "art_style": "neon",
-    "pose": "hands together in front, charging an energy blast, knees bent, intense stare",
+    "pose": "both open palms cupped around a round glowing blue magic orb, knees bent, intense stare",
     "path": "brainrot_collection/cards/secret_rare/1231_DJ_Panda_Cosmic_v1_base.webp"
    },
    {
@@ -8966,7 +8966,7 @@
     "effect": "Deal 20 damage to each benched character.",
     "flavor": "In Italy, the animals evolved differently.",
     "art_style": "render",
-    "pose": "bracing with legs wide and mouth open, about to fire an energy blast",
+    "pose": "bracing with legs wide, a round glowing blue magic orb floating in front of it, intense stare",
     "path": "brainrot_collection/cards/ultra_rare/1275_Lirili_Larila_Prismatic_v1_base.webp"
    },
    {
@@ -9462,7 +9462,7 @@
     "effect": "Gain immunity to effects for 1 turn.",
     "flavor": "Resistance is futile. The brainrot spreads.",
     "art_style": "comic",
-    "pose": "bracing with legs wide and mouth open, about to fire an energy blast",
+    "pose": "bracing with legs wide, a round glowing blue magic orb floating in front of it, intense stare",
     "path": "brainrot_collection/cards/ultra_rare/1301_Boneca_Ambalabu_Full_Art_pil_warm.webp"
    },
    {
@@ -11254,7 +11254,7 @@
     "effect": "Opponent's next attack misses.",
     "flavor": "Transcending logic since 2024.",
     "art_style": "glass",
-    "pose": "bracing low with its mouth wide open, about to fire an energy blast",
+    "pose": "bracing low on all fours, a round glowing blue magic orb floating in front of its face",
     "path": "brainrot_collection/cards/mythical/1395_Girafa_Celeste_Mythical_pil_zoom.webp"
    },
    {
@@ -11750,7 +11750,7 @@
     "effect": "Flip a coin: heads, deal double damage.",
     "flavor": "Some call it madness. We call it culture.",
     "art_style": "engraving",
-    "pose": "bracing low with its mouth wide open, about to fire an energy blast",
+    "pose": "bracing low on all fours, a round glowing blue magic orb floating in front of its face",
     "path": "brainrot_collection/cards/hyper_rare/1421_Glorbo_Fruttodrillo_Cosmic_Hyper_pil_top_view.webp"
    },
    {
@@ -12246,7 +12246,7 @@
     "effect": "Your HP cannot drop below 10 this turn.",
     "flavor": "Resistance is futile. The brainrot spreads.",
     "art_style": "neon",
-    "pose": "bracing low with its mouth wide open, about to fire an energy blast",
+    "pose": "bracing low on all fours, a round glowing blue magic orb floating in front of its face",
     "path": "brainrot_collection/cards/secret_rare/1447_Cocofanto_Elefanto_Cosmic_v1_base.webp"
    },
    {
@@ -14249,7 +14249,7 @@
     "effect": "Flip a coin: heads, deal double damage.",
     "flavor": "Born in the internet, raised in the memes.",
     "art_style": "comic",
-    "pose": "bracing low with its mouth wide open, about to fire an energy blast",
+    "pose": "bracing low on all fours, a round glowing blue magic orb floating in front of its face",
     "path": "brainrot_collection/cards/ultra_rare/1552_Blueberrinni_Octopussini_Classic_Ultra_pil_zoom.webp"
    },
    {
@@ -14745,7 +14745,7 @@
     "effect": "Steal 1 energy from opponent.",
     "flavor": "Reality is just a suggestion.",
     "art_style": "oil",
-    "pose": "bracing low with its mouth wide open, about to fire an energy blast",
+    "pose": "bracing low on all fours, a round glowing blue magic orb floating in front of its face",
     "path": "brainrot_collection/cards/rare/1578_Rhino_Toasterino_Classic_Rare_pil_top_view.webp"
    },
    {
@@ -15241,7 +15241,7 @@
     "effect": "Deal 20 damage to each benched character.",
     "flavor": "It just works.",
     "art_style": "crayon",
-    "pose": "bracing low with its mouth wide open, about to fire an energy blast",
+    "pose": "bracing low on all fours, a round glowing blue magic orb floating in front of its face",
     "path": "brainrot_collection/cards/common/1604_Tracotucotulu_Delapeladustuz_Classic_Standard_v1_base.webp"
    },
    {
