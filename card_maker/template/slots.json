@@ -27,8 +27,8 @@
   "layout": "window",
   "art_style": "watercolour",
   "pose": {
-   "arms": "leaning back with a cocky smirk, weight on one leg",
-   "legs": "leaning back with a cocky smirk, weight on one leg",
+   "arms": "leaning back with a cocky smirk, both feet planted on the ground",
+   "legs": "leaning back with a cocky smirk, both feet planted on the ground",
    "animal": "strutting proudly, chest out, one leg lifted high",
    "flyer": "banking gently to the left, relaxed and smiling"
   }
@@ -265,7 +265,7 @@
   "layout": "full card",
   "art_style": "neon",
   "pose": {
-   "arms": "dodging backward in a deep matrix-style lean, almost horizontal",
+   "arms": "leaning far backward to dodge, knees bent, two feet planted wide apart, both arms swinging back",
    "legs": "dodging backward in a deep lean, almost horizontal",
    "animal": "rolling sideways to dodge, body tilted and off the ground",
    "flyer": "dodging hard to the right, tilted almost upside down"

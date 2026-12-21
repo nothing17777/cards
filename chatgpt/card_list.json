@@ -496,7 +496,7 @@
     "effect": "Opponent discards a card.",
     "flavor": "Born in the internet, raised in the memes.",
     "art_style": "manga",
-    "pose": "dodging backward in a deep matrix-style lean, almost horizontal",
+    "pose": "leaning far backward to dodge, knees bent, two feet planted wide apart, both arms swinging back",
     "path": "brainrot_collection/cards/rare/0831_Chipotle_Burritino_Evolution_Rare_v1_base.webp"
    },
    {
@@ -992,7 +992,7 @@
     "effect": "Summon a random Brainrot ally.",
     "flavor": "When in doubt, brainrot out.",
     "art_style": "comic",
-    "pose": "dodging backward in a deep matrix-style lean, almost horizontal",
+    "pose": "leaning far backward to dodge, knees bent, two feet planted wide apart, both arms swinging back",
     "path": "brainrot_collection/cards/double_rare/0857_Mcdonalds_Hamburguerini_Evolution_pil_cool.webp"
    },
    {
@@ -1068,7 +1068,7 @@
     "effect": "Deal 20 damage to each benched character.",
     "flavor": "The chaos is the point.",
     "art_style": "neon",
-    "pose": "leaning back with a cocky smirk, weight on one leg",
+    "pose": "leaning back with a cocky smirk, both feet planted on the ground",
     "path": "brainrot_collection/cards/secret_rare/0861_Mcdonalds_Hamburguerini_Secret_pil_warm.webp"
    },
    {
@@ -1564,7 +1564,7 @@
     "effect": "Opponent's next attack misses.",
     "flavor": "It just works.",
     "art_style": "neon",
-    "pose": "leaning back with a cocky smirk, weight on one leg",
+    "pose": "leaning back with a cocky smirk, both feet planted on the ground",
     "path": "brainrot_collection/cards/secret_rare/0887_Pugilino_Pizzarello_Fusion_Secret_pil_zoom.webp"
    },
    {
@@ -3014,7 +3014,7 @@
     "effect": "Opponent skips their next turn.",
     "flavor": "Too powerful to be contained.",
     "art_style": "glass",
-    "pose": "dodging backward in a deep matrix-style lean, almost horizontal",
+    "pose": "leaning far backward to dodge, knees bent, two feet planted wide apart, both arms swinging back",
     "path": "brainrot_collection/cards/mythical/0963_Sneaknoggin_Mythical_pil_zoom.webp"
    },
    {
@@ -3090,7 +3090,7 @@
     "effect": "Swap with a benched character.",
     "flavor": "The chaos is the point.",
     "art_style": "comic",
-    "pose": "leaning back with a cocky smirk, weight on one leg",
+    "pose": "leaning back with a cocky smirk, both feet planted on the ground",
     "path": "brainrot_collection/cards/ultra_rare/0967_Sneaknoggin_Fusion_pil_top_view.webp"
    },
    {
@@ -3510,7 +3510,7 @@
     "effect": "Double your DEF stat this round.",
     "flavor": "Reality is just a suggestion.",
     "art_style": "engraving",
-    "pose": "dodging backward in a deep matrix-style lean, almost horizontal",
+    "pose": "leaning far backward to dodge, knees bent, two feet planted wide apart, both arms swinging back",
     "path": "brainrot_collection/cards/hyper_rare/0989_Spaghettino_Malfunziono_Cosmic_Hyper_pil_top_view.webp"
    },
    {
@@ -3586,7 +3586,7 @@
     "effect": "Draw a card.",
     "flavor": "Resistance is futile. The brainrot spreads.",
     "art_style": "manga",
-    "pose": "leaning back with a cocky smirk, weight on one leg",
+    "pose": "leaning back with a cocky smirk, both feet planted on the ground",
     "path": "brainrot_collection/cards/rare/0993_Spaghettino_Malfunziono_Evolution_Rare_v1_base.webp"
    },
    {
@@ -4006,7 +4006,7 @@
     "effect": "Heal 30 HP.",
     "flavor": "Transcending logic since 2024.",
     "art_style": "neon",
-    "pose": "dodging backward in a deep matrix-style lean, almost horizontal",
+    "pose": "leaning far backward to dodge, knees bent, two feet planted wide apart, both arms swinging back",
     "path": "brainrot_collection/cards/secret_rare/1015_Mozzarello_Confusione_Cosmic_v1_base.webp"
    },
    {
@@ -4082,7 +4082,7 @@
     "effect": "All opponents lose 15 HP.",
     "flavor": "The chaos is the point.",
     "art_style": "comic",
-    "pose": "leaning back with a cocky smirk, weight on one leg",
+    "pose": "leaning back with a cocky smirk, both feet planted on the ground",
     "path": "brainrot_collection/cards/double_rare/1019_Mozzarello_Confusione_Evolution_pil_cool.webp"
    },
    {
@@ -5074,7 +5074,7 @@
     "effect": "Double your DEF stat this round.",
     "flavor": "No one can stop the Sahur.",
     "art_style": "glass",
-    "pose": "leaning back with a cocky smirk, weight on one leg",
+    "pose": "leaning back with a cocky smirk, both feet planted on the ground",
     "path": "brainrot_collection/cards/mythical/1071_Bird_Bros_Mythical_pil_zoom.webp"
    },
    {
@@ -5494,7 +5494,7 @@
     "effect": "Opponent's next attack misses.",
     "flavor": "No one can stop the Sahur.",
     "art_style": "comic",
-    "pose": "dodging backward in a deep matrix-style lean, almost horizontal",
+    "pose": "leaning far backward to dodge, knees bent, two feet planted wide apart, both arms swinging back",
     "path": "brainrot_collection/cards/ultra_rare/1093_Puffin_Muffin_Classic_Ultra_pil_zoom.webp"
    },
    {
@@ -5570,7 +5570,7 @@
     "effect": "Steal 1 energy from opponent.",
     "flavor": "No one can stop the Sahur.",
     "art_style": "engraving",
-    "pose": "leaning back with a cocky smirk, weight on one leg",
+    "pose": "leaning back with a cocky smirk, both feet planted on the ground",
     "path": "brainrot_collection/cards/hyper_rare/1097_Puffin_Muffin_Cosmic_Hyper_pil_top_view.webp"
    },
    {
@@ -5990,7 +5990,7 @@
     "effect": "Double your DEF stat this round.",
     "flavor": "The chaos is the point.",
     "art_style": "oil",
-    "pose": "dodging backward in a deep matrix-style lean, almost horizontal",
+    "pose": "leaning far backward to dodge, knees bent, two feet planted wide apart, both arms swinging back",
     "path": "brainrot_collection/cards/rare/1119_Ball_Bros_Classic_Rare_pil_top_view.webp"
    },
    {
@@ -6066,7 +6066,7 @@
     "effect": "Swap with a benched character.",
     "flavor": "The chaos is the point.",
     "art_style": "neon",
-    "pose": "leaning back with a cocky smirk, weight on one leg",
+    "pose": "leaning back with a cocky smirk, both feet planted on the ground",
     "path": "brainrot_collection/cards/secret_rare/1123_Ball_Bros_Cosmic_v1_base.webp"
    },
    {
@@ -6486,7 +6486,7 @@
     "effect": "Deal 20 damage to each benched character.",
     "flavor": "The meme that refuses to die.",
     "art_style": "crayon",
-    "pose": "dodging backward in a deep matrix-style lean, almost horizontal",
+    "pose": "leaning far backward to dodge, knees bent, two feet planted wide apart, both arms swinging back",
     "path": "brainrot_collection/cards/common/1145_Signore_Carapace_Classic_Standard_v1_base.webp"
    },
    {
@@ -6906,7 +6906,7 @@
     "effect": "Swap with a benched character.",
     "flavor": "Too powerful to be contained.",
     "art_style": "render",
-    "pose": "leaning back with a cocky smirk, weight on one leg",
+    "pose": "leaning back with a cocky smirk, both feet planted on the ground",
     "path": "brainrot_collection/cards/ultra_rare/1167_Burguro_and_Fryuro_Prismatic_v1_base.webp"
    },
    {
@@ -7364,7 +7364,7 @@
     "effect": "Swap with a benched character.",
     "flavor": "When in doubt, brainrot out.",
     "art_style": "manga",
-    "pose": "dodging backward in a deep matrix-style lean, almost horizontal",
+    "pose": "leaning far backward to dodge, knees bent, two feet planted wide apart, both arms swinging back",
     "path": "brainrot_collection/cards/rare/1191_Dul_Dul_Dul_Standard_pil_zoom.webp"
    },
    {
@@ -7383,7 +7383,7 @@
     "effect": "Opponent's next attack misses.",
     "flavor": "Some call it madness. We call it culture.",
     "art_style": "render",
-    "pose": "leaning back with a cocky smirk, weight on one leg",
+    "pose": "leaning back with a cocky smirk, both feet planted on the ground",
     "path": "brainrot_collection/cards/double_rare/1192_Dul_Dul_Dul_Holographic_pil_warm.webp"
    },
    {
@@ -7860,7 +7860,7 @@
     "effect": "Draw a card.",
     "flavor": "From the depths of AI, legends emerge.",
     "art_style": "watercolour",
-    "pose": "dodging backward in a deep matrix-style lean, almost horizontal",
+    "pose": "leaning far backward to dodge, knees bent, two feet planted wide apart, both arms swinging back",
     "path": "brainrot_collection/cards/uncommon/1217_DJ_Panda_Standard_pil_top_view.webp"
    },
    {
@@ -7879,7 +7879,7 @@
     "effect": "Deal 20 damage to each benched character.",
     "flavor": "Reality is just a suggestion.",
     "art_style": "manga",
-    "pose": "leaning back with a cocky smirk, weight on one leg",
+    "pose": "leaning back with a cocky smirk, both feet planted on the ground",
     "path": "brainrot_collection/cards/rare/1218_DJ_Panda_Standard_pil_zoom.webp"
    },
    {
@@ -8947,7 +8947,7 @@
     "effect": "Opponent's next attack misses.",
     "flavor": "From the depths of AI, legends emerge.",
     "art_style": "comic",
-    "pose": "leaning back with a cocky smirk, weight on one leg",
+    "pose": "leaning back with a cocky smirk, both feet planted on the ground",
     "path": "brainrot_collection/cards/ultra_rare/1274_Lirili_Larila_Full_Art_pil_cool.webp"
    },
    {
@@ -9443,7 +9443,7 @@
     "effect": "Steal 1 energy from opponent.",
     "flavor": "Resistance is futile. The brainrot spreads.",
     "art_style": "render",
-    "pose": "leaning back with a cocky smirk, weight on one leg",
+    "pose": "leaning back with a cocky smirk, both feet planted on the ground",
     "path": "brainrot_collection/cards/double_rare/1300_Boneca_Ambalabu_Holographic_pil_zoom.webp"
    },
    {
@@ -10416,7 +10416,7 @@
     "effect": "Swap with a benched character.",
     "flavor": "Born in the internet, raised in the memes.",
     "art_style": "flat",
-    "pose": "dodging backward in a deep matrix-style lean, almost horizontal",
+    "pose": "leaning far backward to dodge, knees bent, two feet planted wide apart, both arms swinging back",
     "path": "brainrot_collection/cards/common/1351_Orangutini_Ananasini_Standard_v1_base.webp"
    },
    {
@@ -10435,7 +10435,7 @@
     "effect": "Draw a card.",
     "flavor": "In Italy, the animals evolved differently.",
     "art_style": "watercolour",
-    "pose": "leaning back with a cocky smirk, weight on one leg",
+    "pose": "leaning back with a cocky smirk, both feet planted on the ground",
     "path": "brainrot_collection/cards/uncommon/1352_Orangutini_Ananasini_Standard_pil_top_view.webp"
    },
    {
@@ -12476,7 +12476,7 @@
     "effect": "Opponent's next attack misses.",
     "flavor": "Reality is just a suggestion.",
     "art_style": "flat",
-    "pose": "leaning back with a cocky smirk, weight on one leg",
+    "pose": "leaning back with a cocky smirk, both feet planted on the ground",
     "path": "brainrot_collection/cards/common/1459_Frulli_Frulla_Standard_v1_base.webp"
    },
    {

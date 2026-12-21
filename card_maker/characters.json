@@ -14,13 +14,13 @@
  "bombardiro_crocodilo": {
   "name": "Bombardiro Crocodilo",
   "body": "flyer",
-  "look": "a crocodile whose body is a friendly grey propeller plane, crocodile head at the front, two smooth clean wings with nothing hanging under them, propellers, tail fin, no legs",
+  "look": "a crocodile whose body is a friendly grey propeller plane, crocodile head at the front, two smooth clean wings with nothing hanging under them, one propeller on each wing, plain grey tail fin with no marking, grey crocodile skin, two short crocodile legs",
   "clean": "Remove all bombs, pods and guns under and on the wings; the wings are smooth and empty. No round markings."
  },
  "chimpanzini_bananini": {
   "name": "Chimpanzini Bananini",
   "body": "arms",
-  "look": "a green-furred chimpanzee whose body is a half-peeled banana, two arms, two legs"
+  "look": "a green-furred chimpanzee whose torso is a half-peeled banana like a costume, the banana upright and in line with the neck, two arms, two legs"
  },
  "tung_tung_tung_sahur": {
   "name": "Tung Tung Tung Sahur",

@@ -119,9 +119,18 @@ def cutouts(files):
         im.crop(box).save(dst, quality=92)
 
 
-def prompt(who, pose):
+# Flying characters otherwise come out at the angle of their source picture on every card.
+VIEWS = ("exact side profile, facing right", "straight from the front, face to face, perfectly symmetrical", "from far below, looking up at the belly",
+         "from directly above, looking down at the back", "from behind, looking back over the shoulder", "tilted steeply upward, nose to the sky, facing right",
+         "tilted steeply downward, nose to the ground", "rolled over sideways, one wing up and one wing down", "extreme close-up perspective, huge head, tiny tail")
+
+
+def prompt(who, pose, slot):
+    view = ""
+    if who["body"] == "flyer" and "seen from" not in pose:
+        view = f"New camera angle, clearly different from the reference: {VIEWS[slot * 4 % len(VIEWS)]}. "
     group = who.get("group", "")
-    return (f"Redraw this exact same character in a completely new pose: {group + ' ' if group else ''}{pose}. "
+    return (f"Redraw this exact same character in a completely new pose: {group + ' ' if group else ''}{pose}. {view}"
             f"Dynamic, expressive, cartoonish. Keep the same face, body shape, number of legs and arms, colours, clothes and materials as the "
             f"reference: {who['look']}. Only one head{' each' if group else ''}, no extra limbs. Whole body visible with space around it, nothing cropped. "
             f"Plain flat light grey studio background, no floor objects, {RULES}")
@@ -207,7 +216,7 @@ def main():
         plan = {c: plan_poses(c, who, slots) for c in group}
         for c in group:
             keep_drawn(c, who[c]["body"], plan[c], slots)
-        draw([dict(ref=source(c, who[c]), out=raw(c, s["slot"]), prompt=prompt(who[c], plan[c][s["slot"] - 1]), again=bool(o.redo),
+        draw([dict(ref=source(c, who[c]), out=raw(c, s["slot"]), prompt=prompt(who[c], plan[c][s["slot"] - 1], s["slot"]), again=bool(o.redo),
                    seed=random.randrange(10 ** 9) if o.redo else 1000 + (s["slot"] - 1) * 77)
               for c in group for s in slots if not o.redo or s["slot"] in o.redo])
         cutouts([(raw(c, n), cut(c, n)) for c in group for n in range(1, 28)
